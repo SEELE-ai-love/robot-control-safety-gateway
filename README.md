@@ -103,6 +103,16 @@ make test
 - **生成命令**：`make report`
 - **数据文件**：`results/stage3_hil/sitl_udp_8888_lpos_dt.csv`、`results/stage3_hil/6c_ch340_460800_lpos_dt.csv`、`results/stage3_hil/6c_ch340_460800_timesync.csv`、`results/stage3_hil/hil_real_6c_flight_trace.csv`
 
+### 7. 历史阶段实测图归档（真机 6C 首次起降闭环 & SITL ULog 轨迹精度）
+![真机 6C H3 自主起降闭环曲线](docs/figures/legacy/h3_real_6c_flight_plot.png)
+- **样本量与环境**：`n = 1,868` 遥测帧，真实 `Pixhawk 6C-SIH`（`IDLE → PRESTREAM → WAIT_ARM → TAKEOFF 2.52m → HOLD → LANDING → IDLE`，0 故障）
+- **数据文件**：`results/h3_6c_sih_live/gateway_h3_visual_demo.log`、`results/h3_6c_sih_live/recorder.log`
+
+![SITL ULog 飞行轨迹分析](docs/figures/legacy/flight_trajectory_analysis.png)
+![SITL ULog 水平跟踪误差](docs/figures/legacy/flight_tracking_error_xy.png)
+- **样本量与环境**：SITL `gz_x500` 单次 43.4 s Offboard 轨迹分析（稳态高度 RMSE `0.082 m`、水平 XY RMSE `0.065 m`，人工接管 40 ms 切 `AUTO_LAND`；另附交互式离线系统架构图 [`docs/full_system_vision_hil_architecture.html`](docs/full_system_vision_hil_architecture.html)）
+- **生成工具与数据源**：`tools/analyze_flight.py` 解析 PX4 ULog（原 `.ulg` 较大未入库，归档图保留在 `docs/figures/legacy/`）
+
 ### 缺数据或 `N < 10` 的图表（诚实标「待做」）
 - `docs/figures/F4_recover.png`：**待做**（当前恢复时间样本量 `N = 1~2 < 10`，脚本自动跳过）。
 - `docs/figures/F6_heartbeat.png`：**待做**（缺少 `/fmu/in/offboard_control_mode` 的 `rosbag2` 实录，脚本自动跳过）。

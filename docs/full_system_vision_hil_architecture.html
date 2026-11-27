@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PX4 硬件在环（SIH）与 Linux 边缘视觉安全网关 — 全链路系统架构与工作流</title>
+  <style>
+    :root {
+      --bg: #0b1120;
+      --surface: #111827;
+      --surface-2: #1e293b;
+      --border: #334155;
+      --text: #f1f5f9;
+      --muted: #94a3b8;
+      --blue: #38bdf8;
+      --indigo: #818cf8;
+      --green: #34d399;
+      --amber: #fbbf24;
+      --orange: #fb923c;
+      --red: #f87171;
+      --purple: #c084fc;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: "Microsoft YaHei", "Segoe UI", -apple-system, BlinkMacSystemFont, sans-serif;
+      background: radial-gradient(circle at 20% 0%, #172554 0%, var(--bg) 55%);
+      color: var(--text);
+      line-height: 1.55;
+      padding: 20px 24px 40px;
+      min-height: 100vh;
+    }
+    .container { max-width: 1440px; margin: 0 auto; }
+
+    /* Header */
+    .header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: flex-end;
+      gap: 14px;
+      padding-bottom: 16px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 18px;
+    }
+    .header h1 {
+      font-size: 22px;
+      font-weight: 700;
+      letter-spacing: 0.3px;
+      background: linear-gradient(90deg, #e0f2fe, #93c5fd, #a5b4fc);
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+    }
+    .header .sub {
+      font-size: 13px;
+      color: var(--muted);
+      margin-top: 4px;
+      font-family: Consolas, "Courier New", monospace;
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 8px; }
+    .badge {
+      font-size: 11.5px;
+      padding: 4px 10px;
+      border-radius: 999px;
+      border: 1px solid var(--border);
+      background: rgba(30, 41, 59, 0.85);
+      color: #cbd5e1;
+      font-weight: 600;
+    }
+    .badge.ok { border-color: rgba(52, 211, 153, 0.5); color: var(--green); }
+    .badge.freeze { border-color: rgba(56, 189, 248, 0.5); color: var(--blue); }
+
+    /* Scenario Bar */
+    .scenario-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 8px;
+      background: rgba(17, 24, 39, 0.85);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 10px 14px;
+      margin-bottom: 14px;
+    }
+    .scenario-bar .label {
+      font-size: 12.5px;
+      font-weight: 700;
+      color: var(--muted);
+      margin-right: 4px;
+    }
+    .sc-btn {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-2);
+      color: #cbd5e1;
+      padding: 6px 12px;
+      border-radius: 8px;
+      font-size: 12.5px;
+      font-weight: 600;
+      transition: all 0.18s ease;
+    }
+    .sc-btn:hover { border-color: var(--blue); color: #fff; }
+    .sc-btn.active[data-sc="normal"] { background: rgba(16, 185, 129, 0.2); border-color: var(--green); color: #a7f3d0; }
+    .sc-btn.active[data-sc="occlude"] { background: rgba(251, 191, 36, 0.2); border-color: var(--amber); color: #fde68a; }
+    .sc-btn.active[data-sc="stale"] { background: rgba(251, 146, 60, 0.2); border-color: var(--orange); color: #fed7aa; }
+    .sc-btn.active[data-sc="serial"] { background: rgba(248, 113, 113, 0.2); border-color: var(--red); color: #fecaca; }
+    .sc-btn.active[data-sc="manual"] { background: rgba(192, 132, 252, 0.2); border-color: var(--purple); color: #e9d5ff; }
+
+    /* Scenario Banner */
+    .sc-banner {
+      border-radius: 10px;
+      padding: 11px 16px;
+      margin-bottom: 18px;
+      border: 1px solid var(--border);
+      background: rgba(30, 41, 59, 0.7);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 10px;
+      font-size: 13px;
+    }
+    .sc-banner strong { font-size: 13.5px; }
+    .sc-path {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 12px;
+      padding: 3px 9px;
+      border-radius: 6px;
+      background: rgba(15, 23, 42, 0.85);
+      border: 1px solid rgba(148, 163, 184, 0.25);
+      color: #e2e8f0;
+    }
+
+    /* Main Architecture Grid */
+    .arch-grid {
+      display: grid;
+      grid-template-columns: 220px 1fr 270px;
+      gap: 16px;
+      align-items: stretch;
+    }
+    @media (max-width: 1180px) {
+      .arch-grid { grid-template-columns: 1fr; }
+    }
+
+    .zone {
+      background: rgba(17, 24, 39, 0.88);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 14px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      position: relative;
+    }
+    .zone-title {
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.6px;
+      color: var(--blue);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding-bottom: 8px;
+      border-bottom: 1px dashed rgba(148, 163, 184, 0.25);
+    }
+    .zone-title .tag {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 6px;
+      background: rgba(56, 189, 248, 0.14);
+      color: #7dd3fc;
+      text-transform: none;
+    }
+
+    /* Node Cards */
+    .node {
+      background: var(--surface-2);
+      border: 1.5px solid var(--border);
+      border-radius: 11px;
+      padding: 11px 12px;
+      cursor: pointer;
+      transition: all 0.2s ease;
+      position: relative;
+    }
+    .node:hover { border-color: var(--blue); transform: translateY(-1px); }
+    .node.selected { box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.45); border-color: var(--blue); }
+    .node.hl-ok { border-color: var(--green); box-shadow: 0 0 14px rgba(52, 211, 153, 0.22); }
+    .node.hl-warn { border-color: var(--amber); box-shadow: 0 0 14px rgba(251, 191, 36, 0.26); }
+    .node.hl-orange { border-color: var(--orange); box-shadow: 0 0 14px rgba(251, 146, 60, 0.28); }
+    .node.hl-err { border-color: var(--red); box-shadow: 0 0 16px rgba(248, 113, 113, 0.32); }
+    .node.hl-purple { border-color: var(--purple); box-shadow: 0 0 16px rgba(192, 132, 252, 0.32); }
+    .node.dim { opacity: 0.42; }
+
+    .node-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 6px;
+    }
+    .node-name { font-size: 14px; font-weight: 700; color: #f8fafc; }
+    .pill {
+      font-size: 10.5px;
+      padding: 2px 7px;
+      border-radius: 999px;
+      font-weight: 700;
+      white-space: nowrap;
+    }
+    .pill.done { background: rgba(52, 211, 153, 0.16); color: var(--green); border: 1px solid rgba(52, 211, 153, 0.4); }
+    .pill.next { background: rgba(251, 191, 36, 0.16); color: var(--amber); border: 1px solid rgba(251, 191, 36, 0.4); }
+    .pill.frozen { background: rgba(56, 189, 248, 0.16); color: var(--blue); border: 1px solid rgba(56, 189, 248, 0.4); }
+    .pill.hw { background: rgba(192, 132, 252, 0.16); color: var(--purple); border: 1px solid rgba(192, 132, 252, 0.4); }
+
+    .node-body { font-size: 12px; color: #cbd5e1; }
+    .node-body ul { list-style: none; margin-top: 4px; }
+    .node-body li { margin: 3px 0; padding-left: 11px; position: relative; }
+    .node-body li::before { content: "•"; position: absolute; left: 0; color: var(--blue); }
+    code {
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 11.3px;
+      background: rgba(15, 23, 42, 0.78);
+      padding: 1px 5px;
+      border-radius: 4px;
+      color: #93c5fd;
+    }
+
+    /* Middle Pi Pipeline Grid */
+    .pi-pipeline {
+      display: grid;
+      grid-template-columns: 1fr 24px 1fr 24px 1.15fr;
+      gap: 6px;
+      align-items: stretch;
+    }
+    @media (max-width: 1180px) {
+      .pi-pipeline { grid-template-columns: 1fr; }
+      .arrow-col { transform: rotate(90deg); margin: 4px auto; }
+    }
+    .arrow-col {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      color: var(--blue);
+      font-weight: 700;
+      font-size: 18px;
+      user-select: none;
+    }
+    .arrow-label {
+      font-size: 10px;
+      font-family: Consolas, monospace;
+      color: var(--muted);
+      writing-mode: vertical-rl;
+      margin-top: 4px;
+    }
+
+    /* Dual-thread sub-box inside perception */
+    .sub-box {
+      margin-top: 7px;
+      padding: 7px 8px;
+      border-radius: 7px;
+      background: rgba(15, 23, 42, 0.65);
+      border: 1px solid rgba(148, 163, 184, 0.22);
+      font-size: 11.5px;
+    }
+    .sub-box .st { font-weight: 700; color: #7dd3fc; margin-bottom: 2px; }
+    .slot-badge {
+      display: block;
+      text-align: center;
+      margin: 5px 0;
+      padding: 3px 6px;
+      border-radius: 5px;
+      background: rgba(251, 191, 36, 0.14);
+      border: 1px dashed rgba(251, 191, 36, 0.55);
+      color: #fde68a;
+      font-size: 11px;
+      font-weight: 700;
+    }
+
+    /* Bus bar under Pi pipeline */
+    .bus-bar {
+      display: grid;
+      grid-template-columns: 1.25fr 1fr;
+      gap: 10px;
+      margin-top: 2px;
+    }
+    @media (max-width: 900px) { .bus-bar { grid-template-columns: 1fr; } }
+
+    .wiring-box {
+      background: rgba(15, 23, 42, 0.82);
+      border: 1px solid rgba(248, 113, 113, 0.35);
+      border-radius: 9px;
+      padding: 9px 11px;
+      font-size: 11.8px;
+    }
+    .wiring-box .wt { color: #fca5a5; font-weight: 700; margin-bottom: 4px; }
+
+    /* Inspector + Bottom Grid */
+    .bottom-grid {
+      display: grid;
+      grid-template-columns: 1.15fr 1fr 1.05fr;
+      gap: 16px;
+      margin-top: 16px;
+    }
+    @media (max-width: 1100px) { .bottom-grid { grid-template-columns: 1fr; } }
+
+    .panel {
+      background: rgba(17, 24, 39, 0.9);
+      border: 1px solid var(--border);
+      border-radius: 13px;
+      padding: 14px 16px;
+    }
+    .panel h3 {
+      font-size: 13.5px;
+      color: var(--blue);
+      margin-bottom: 10px;
+      padding-bottom: 6px;
+      border-bottom: 1px solid rgba(148, 163, 184, 0.2);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    .kv-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+    .kv-table th, .kv-table td {
+      text-align: left;
+      padding: 6px 8px;
+      border-bottom: 1px solid rgba(51, 65, 85, 0.6);
+      vertical-align: top;
+    }
+    .kv-table th { color: var(--muted); width: 32%; font-weight: 600; }
+
+    .stage-item {
+      display: flex;
+      gap: 10px;
+      padding: 7px 0;
+      border-bottom: 1px dashed rgba(51, 65, 85, 0.7);
+      font-size: 12.2px;
+    }
+    .stage-item:last-child { border-bottom: none; }
+    .stage-dot {
+      width: 22px;
+      height: 22px;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 11px;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+    .stage-dot.done { background: rgba(52, 211, 153, 0.2); color: var(--green); border: 1px solid var(--green); }
+    .stage-dot.cur { background: rgba(251, 191, 36, 0.22); color: var(--amber); border: 1px solid var(--amber); }
+    .stage-dot.todo { background: rgba(148, 163, 184, 0.12); color: var(--muted); border: 1px solid var(--border); }
+
+    .formula {
+      background: rgba(15, 23, 42, 0.8);
+      border-left: 3px solid var(--indigo);
+      padding: 8px 10px;
+      border-radius: 6px;
+      font-family: Consolas, "Courier New", monospace;
+      font-size: 11.8px;
+      color: #e0e7ff;
+      margin: 7px 0;
+    }
+    .footer-note {
+      margin-top: 14px;
+      text-align: center;
+      font-size: 11.5px;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <!-- Top Header -->
+    <div class="header">
+      <div>
+        <h1>PX4 硬件在环（SIH）与 Linux 边缘视觉安全网关 — 全链路系统架构与工作流</h1>
+        <div class="sub">GF100 UVC (60fps MJPG) ──▶ Raspberry Pi 4B / Ubuntu 22.04 (ROS 2 Humble · C++17) ──▶ UART uXRCE-DDS ──▶ Pixhawk 6C (PX4 v1.15.4 SIH) + QGC Bypass</div>
+      </div>
+      <div class="badges">
+        <span class="badge ok">● 6C SIH 物理串口闭环已通</span>
+        <span class="badge ok">● GF100 C++ 感知节点已通</span>
+        <span class="badge freeze">🔒 gateway/ v1.0 冻结只读</span>
+      </div>
+    </div>
+
+    <!-- Interactive Scenario Switcher -->
+    <div class="scenario-bar">
+      <span class="label">工作流 / 故障路径推演（点击高亮链路）：</span>
+      <button class="sc-btn active" data-sc="normal" onclick="setScenario('normal')">🟢 正常视觉跟随闭环 (T1)</button>
+      <button class="sc-btn" data-sc="occlude" onclick="setScenario('occlude')">🟡 遮挡 / 拔相机断流 (T2/T3 · R5)</button>
+      <button class="sc-btn" data-sc="stale" onclick="setScenario('stale')">🟠 感知延迟注水 (T4 · R4)</button>
+      <button class="sc-btn" data-sc="serial" onclick="setScenario('serial')">🔴 拔串口 / 6C 断电重启 (F9/F10 · R6)</button>
+      <button class="sc-btn" data-sc="manual" onclick="setScenario('manual')">🟣 飞手 QGC 人工接管 (F7 · R8)</button>
+    </div>
+
+    <div class="sc-banner" id="sc-banner"></div>
+
+    <!-- Main 3-Zone Architecture -->
+    <div class="arch-grid">
+      <!-- ZONE 1: Hardware Sensor -->
+      <div class="zone">
+        <div class="zone-title">
+          <span>① 硬件传感器层</span>
+          <span class="tag">USB 2.0 UVC</span>
+        </div>
+
+        <div class="node" id="node-cam" onclick="selectNode('cam')">
+          <div class="node-head">
+            <span class="node-name">GF100 工业相机</span>
+            <span class="pill done">已实测</span>
+          </div>
+          <div class="node-body">
+            <ul>
+              <li>芯片：<code>Realtek 0bda:1376</code></li>
+              <li>黄金工作点：<code>640×480 @ MJPG 60fps</code>（YUYV 仅 10fps）</li>
+              <li>镜头：M12 手动定焦拧清胶带锁死</li>
+              <li><code>v4l2-ctl</code> 锁手动曝光 + <code>50Hz</code> 防闪烁</li>
+              <li>功耗：<code>5V &lt; 100mA</code>（不拖垮树莓派）</li>
+              <li>部署：<code>udev</code> 固定为 <code>/dev/camera_gf100</code></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="node" id="node-marker" onclick="selectNode('marker')">
+          <div class="node-head">
+            <span class="node-name">物理测试靶标</span>
+            <span class="pill hw">实测真值</span>
+          </div>
+          <div class="node-body">
+            <ul>
+              <li>ArUco <code>DICT_4X4_50</code>（15 cm 硬板贴平）</li>
+              <li>9×6 棋盘格一次性内参标定（目标重投影 &lt; 0.5 px）</li>
+              <li>卷尺测距验证：<code>0.5 / 1.0 / 1.5 m</code></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZONE 2: Edge Compute (Ubuntu / Raspberry Pi 4B) -->
+      <div class="zone">
+        <div class="zone-title">
+          <span>② Linux 边缘计算层（当前：Ubuntu 22.04 VM ──▶ 终态：Raspberry Pi 4B · Ubuntu Server 22.04 ARM64）</span>
+          <span class="tag">ROS 2 Humble · C++17</span>
+        </div>
+
+        <div class="pi-pipeline">
+          <!-- Perception Node -->
+          <div class="node" id="node-perc" onclick="selectNode('perc')">
+            <div class="node-head">
+              <span class="node-name">perception_node</span>
+              <span class="pill done">已跑通</span>
+            </div>
+            <div class="node-body">
+              <div class="sub-box">
+                <div class="st">采集线程 (Capture Thread)</div>
+                <code>cap.grab()</code> → <b>立刻取 <code>this->now()</code> 采集戳</b> → <code>retrieve()</code>
+              </div>
+              <span class="slot-badge">单槽最新帧覆盖缓冲（处理不过来直接丢旧帧）</span>
+              <div class="sub-box">
+                <div class="st">处理线程 (Process Thread)</div>
+                灰度 → ArUco (4.5.4/4.7+ 编译期兼容) → <code>solvePnP</code> → 单位四元数<br/>
+                • 无标记：<b>严格不发任何消息</b><br/>
+                • 输出：<code>/perception/marker</code> (<code>camera_optical</code>)<br/>
+                • 1Hz 统计：<code>/perception/stats</code> (JSON)
+              </div>
+            </div>
+          </div>
+
+          <div class="arrow-col">→<span class="arrow-label">/perception/marker</span></div>
+
+          <!-- Mission Follow Node -->
+          <div class="node" id="node-follow" onclick="selectNode('follow')">
+            <div class="node-head">
+              <span class="node-name">mission_follow</span>
+              <span class="pill next">下一步编写</span>
+            </div>
+            <div class="node-body">
+              <ul>
+                <li>订阅：<code>/perception/marker</code> + <code>/fmu/out/vehicle_local_position</code></li>
+                <li>坐标转换：相机系 → 机体系 FRD → PX4 NED</li>
+                <li>目标生成：悬停点 + <code>kp × 偏移</code>，做 <code>max_offset</code> 限幅与低通滤波</li>
+                <li><b>关键约束：</b><code>header.stamp</code> <b>原样沿用 marker 采集戳</b></li>
+                <li><b>丢目标策略：</b>立刻停发，绝不沿用旧值</li>
+                <li><b>红线：</b>严禁直接发布任何 <code>/fmu/in/*</code></li>
+                <li>输出：<code>/gateway/cmd</code> (<code>frame_id=ned</code>)</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="arrow-col">→<span class="arrow-label">/gateway/cmd</span></div>
+
+          <!-- Safety Gateway Node -->
+          <div class="node" id="node-gw" onclick="selectNode('gw')">
+            <div class="node-head">
+              <span class="node-name">gateway_cmd_whitelist</span>
+              <span class="pill frozen">🔒 v1.0 冻结</span>
+            </div>
+            <div class="node-body">
+              <ul>
+                <li><b>三层模式：</b><code>Preview</code> (默认安全锁) → <code>Shadow</code> → <code>Live</code></li>
+                <li><b>9 态确定性 FSM：</b><code>IDLE · PRESTREAM · WAIT_ARM · TAKEOFF · HOLD · MISSION · LANDING · RELEASED · FAULT</code></li>
+                <li><b>白名单 R1–R4（0.16–0.69 ms 拦截）：</b>NaN/Inf · 围栏 · 跳变 · <code>TTL</code> 过期戳</li>
+                <li><b>运行保护 R5–R8：</b>上游断流 · 飞控心跳 · 低电 · 人工接管锁存（22–24 ms）</li>
+                <li><b>只由网关唯一发布：</b><code>/fmu/in/offboard_control_mode</code>、<code>trajectory_setpoint</code>、<code>vehicle_command</code></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- Agent & Physical Serial Wiring -->
+        <div class="bus-bar">
+          <div class="node" id="node-agent" onclick="selectNode('agent')">
+            <div class="node-head">
+              <span class="node-name">MicroXRCEAgent（串口 DDS 桥接）</span>
+              <span class="pill done">已跑通</span>
+            </div>
+            <div class="node-body">
+              <ul>
+                <li><b>当前 VM 台架：</b>CH340 <code>/dev/ttyUSB0 @ 460800 bps</code>（已测出 ~1.0s 带宽抖动）</li>
+                <li><b>树莓派 4B 终态：</b>GPIO PL011 硬件串口 <code>/dev/ttyAMA0 @ 921600 bps</code>（<code>dtoverlay=disable-bt</code>，关串口控制台）</li>
+                <li><b>SIH 旁路辅助：</b><code>sih_battery_shim.py</code>（弥补 PX4 1.15.4 <code>rcS</code> SIH 分支不启 <code>battery_status</code>）</li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="wiring-box" id="node-wire" onclick="selectNode('wire')" style="cursor:pointer;">
+            <div class="wt">⚡ 物理三线 UART 铁律（TELEM2 JST-GH 6P · 俯视机头朝上）</div>
+            <div>• 最右 <b>Pin 1 (+5V)</b>：<b>悬空包死，绝对不接！</b>（防短路与串口倒灌）</div>
+            <div>• 右数第 2 <b>Pin 2 (6C TX)</b> ──▶ 边缘端 <b>RX</b>（Pi Pin10 / CH340 RXD）</div>
+            <div>• 右数第 3 <b>Pin 3 (6C RX)</b> ──▶ 边缘端 <b>TX</b>（Pi Pin8 / CH340 TXD）</div>
+            <div>• 最左 <b>Pin 6 (GND)</b> ──▶ 共地 <b>GND</b>（Pi Pin6 / CH340 GND，上电前蜂鸣档必测）</div>
+          </div>
+        </div>
+      </div>
+
+      <!-- ZONE 3: Real Flight Controller & QGC -->
+      <div class="zone">
+        <div class="zone-title">
+          <span>③ 真飞控硬件与旁路</span>
+          <span class="tag">STM32H7 · NuttX</span>
+        </div>
+
+        <div class="node" id="node-6c" onclick="selectNode('6c')">
+          <div class="node-head">
+            <span class="node-name">Pixhawk 6C (SIH)</span>
+            <span class="pill done">已实测起降</span>
+          </div>
+          <div class="node-body">
+            <ul>
+              <li>固件：自编 <b>PX4 v1.15.4</b>（<code>board_id=56</code>，与 <code>px4_msgs</code> 同 ABI）</li>
+              <li>仿真：<code>SYS_HITL=2</code> + <code>SIH Quadrotor X</code>（芯片内实时跑动力学与 EKF2）</li>
+              <li>通信：<code>TELEM2 (/dev/ttyS3)</code> 跑 <code>uxrce_dds_client</code>（<code>MAV_1_CONFIG=0</code>）</li>
+              <li><b>断链硬件兜底：</b>串口断开后由 PX4 自身 <code>COM_OF_LOSS_T</code> 接管保底</li>
+              <li>日志：SD 卡 ULog 黑匣子 + <code>pyulog</code> / PlotJuggler</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="node" id="node-qgc" onclick="selectNode('qgc')">
+          <div class="node-head">
+            <span class="node-name">QGroundControl (旁路)</span>
+            <span class="pill hw">独立 MAVLink</span>
+          </div>
+          <div class="node-body">
+            <ul>
+              <li>接口：独立 <code>USB-C (/dev/ttyACM0)</code>，不与主控 DDS 争抢串口</li>
+              <li>职责：实时监控地图/高度/模式、全量参数备份与刷固件</li>
+              <li><b>最高优先级接管：</b>人工切 <code>Hold/Loiter</code> 触发网关 R8 锁存 <code>RELEASED</code></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom 3-Column Engineering Reference -->
+    <div class="bottom-grid">
+      <!-- Left: Node Detail Inspector -->
+      <div class="panel">
+        <h3><span>🔍 节点 / 模块详情检视器（点击上方任意卡片查看）</span><span id="insp-tag" style="font-size:11px;color:#94a3b8;">当前：perception_node</span></h3>
+        <table class="kv-table" id="insp-table"></table>
+      </div>
+
+      <!-- Center: Timestamp & Coordinate Chain -->
+      <div class="panel">
+        <h3><span>🧭 关键设计：采集时间戳透传 &amp; 坐标系变换</span></h3>
+        <div style="font-size:12.2px;color:#cbd5e1;">
+          <b>1. 为什么时间戳必须从 <code>grab()</code> 透传到网关 R4？</b>
+          <div class="formula">t_cap = now() [grab()返回瞬间]
+  ──▶ /perception/marker (header.stamp = t_cap)
+  ──▶ mission_follow (原样沿用 t_cap，绝不重写 now)
+  ──▶ gateway R4: if (now - t_cap &gt; ttl_ms) REJECT</div>
+          只要相机驱动卡顿、处理线程变慢或跨机时钟漂移，指令到达网关时就会自动“变老”，R4 无需认识相机就能精准拦截。
+        </div>
+        <div style="font-size:12.2px;color:#cbd5e1;margin-top:10px;">
+          <b>2. 三级坐标系转换（前视固连假设）</b>
+          <div class="formula">OpenCV 相机系:  (x右, y下, z前)
+   ──▶ 机体系 FRD:  X前 = z_cam, Y右 = x_cam, Z下 = y_cam
+   ──▶ PX4 本地 NED: R(vehicle_attitude) · P_FRD + P_curr</div>
+        </div>
+      </div>
+
+      <!-- Right: 5-Stage Workflow Progress -->
+      <div class="panel">
+        <h3><span>📋 全局推进工作流（从现在到封板）</span><span style="font-size:11px;color:#34d399;">已完成 3/8 里程碑</span></h3>
+        <div class="stage-item">
+          <div class="stage-dot done">✓</div>
+          <div><b>网关 v1.0 + 6C SIH 闭环 + GF100 感知节点</b><br/><span style="color:var(--muted);">9/9 单测 · SITL F1–F8 · 真 6C 物理串口起降曲线 · GF100 实时 ArUco</span></div>
+        </div>
+        <div class="stage-item">
+          <div class="stage-dot cur">1</div>
+          <div><b>阶段 1 · GF100 标定 + 测距误差表</b>（半天）<br/><span style="color:var(--muted);">锁焦 → 棋盘格标定 YAML (&lt;0.5px) → 0.5/1.0/1.5m 卷尺误差表</span></div>
+        </div>
+        <div class="stage-item">
+          <div class="stage-dot cur">2</div>
+          <div><b>阶段 2 · mission_follow + 视觉故障 T1–T4</b>（1–2天）<br/><span style="color:var(--muted);">接进网关跑通 SITL 跟随 → T1跟随 / T2遮挡 / T3拔相机 / T4延迟</span></div>
+        </div>
+        <div class="stage-item">
+          <div class="stage-dot todo">3</div>
+          <div><b>阶段 3 · 真 6C 故障注入 + SITL/HIL 对比表</b>（2天）<br/><span style="color:var(--muted);">SITL 补 N≥10 + 6C 重跑 F1/F3/F7 + F9拔串口 + F10断电重启</span></div>
+        </div>
+        <div class="stage-item">
+          <div class="stage-dot todo">4</div>
+          <div><b>阶段 4 · 树莓派 4B 部署与 30min 长稳汇合</b>（2–3天）<br/><span style="color:var(--muted);">Ubuntu Server 22.04 → PL011 921600 → udev/systemd → CPU/温控</span></div>
+        </div>
+        <div class="stage-item">
+          <div class="stage-dot todo">5</div>
+          <div><b>阶段 5 · 4 张实测表 + 一镜到底视频封板</b>（1–2天）<br/><span style="color:var(--muted);">回填简历最终实测数 → 全力转入 PCB 与嵌入式面试</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-note">
+      PX4 Offboard Safety Gateway + Hardware-in-the-Loop (Pixhawk 6C SIH) + Edge Vision Architecture · 离线单文件 HTML，可常驻浏览器随时对照推进
+    </div>
+  </div>
+
+  <script>
+    const SCENARIOS = {
+      normal: {
+        title: "🟢 正常视觉闭环跟随 (T1)",
+        desc: "GF100 以 60fps MJPG 采集 → perception_node 双线程解算 3D 位姿并打上 grab() 采集戳 → mission_follow 换算为 NED 限幅目标并透传时间戳 → 网关 R1–R8 全部放行 → 串口 DDS 驱动真 6C SIH 实时跟随。",
+        path: "GF100 → perception_node → mission_follow → gateway(MISSION) → Agent → Pixhawk 6C",
+        color: "#34d399",
+        highlights: {
+          "node-cam": "hl-ok", "node-marker": "hl-ok", "node-perc": "hl-ok",
+          "node-follow": "hl-ok", "node-gw": "hl-ok", "node-agent": "hl-ok", "node-6c": "hl-ok", "node-qgc": "dim"
+        }
+      },
+      occlude: {
+        title: "🟡 遮挡标记 / 物理拔相机断流 (T2 / T3 · R5)",
+        desc: "遮挡标记时 ids 为空，或拔相机时 cap.grab() 报错 → perception_node 严格不发任何消息 → mission_follow 不沿用旧值立刻停发 /gateway/cmd → 约 1s (cmd_timeout_ms) 后网关 R5 看门狗触发：MISSION → HOLD 原地安全悬停。",
+        path: "GF100 遮挡/断开 ✕ perception 静默 ✕ mission 停发 ──▶ gateway R5 → HOLD",
+        color: "#fbbf24",
+        highlights: {
+          "node-cam": "hl-warn", "node-marker": "hl-warn", "node-perc": "hl-warn",
+          "node-follow": "hl-warn", "node-gw": "hl-warn", "node-agent": "dim", "node-6c": "hl-ok", "node-qgc": "dim"
+        }
+      },
+      stale: {
+        title: "🟠 感知卡顿 / 人为注入延迟 (T4 · R4 过期时间戳拦截)",
+        desc: "开启 artificial_delay_ms 或树莓派高负载推理变慢 → mission_follow 原样透传 grab() 采集时刻戳 → 网关校验 (now - header.stamp) > ttl_ms (500ms) → R4 在 0.16–0.69ms 内原地拒收（stale stamp），旧位置绝不进入飞控。",
+        path: "perception (旧 t_cap) → mission_follow (透传 t_cap) ──▶ gateway R4 原地拒收",
+        color: "#fb923c",
+        highlights: {
+          "node-cam": "dim", "node-marker": "dim", "node-perc": "hl-orange",
+          "node-follow": "hl-orange", "node-gw": "hl-orange", "node-agent": "dim", "node-6c": "dim", "node-qgc": "dim"
+        }
+      },
+      serial: {
+        title: "🔴 物理拔插 TELEM2 串口 / 6C 断电重启 (F9 / F10 · R6 双边兜底)",
+        desc: "物理断链后网关指令无法到达 6C → 【职责边界】飞控侧由 PX4 自身 COM_OF_LOSS_T 接管安全降落/悬停；边缘端网关 R6 心跳超时锁死 FAULT，插回串口或重启恢复后绝不自动抢控，必须人工显式复位。",
+        path: "TELEM2 物理断开 ✕ ──▶ 6C: COM_OF_LOSS_T 兜底 | 网关: R6 锁死 FAULT",
+        color: "#f87171",
+        highlights: {
+          "node-cam": "dim", "node-marker": "dim", "node-perc": "dim", "node-follow": "dim",
+          "node-gw": "hl-err", "node-agent": "hl-err", "node-6c": "hl-err", "node-qgc": "hl-ok"
+        }
+      },
+      manual: {
+        title: "🟣 飞手通过 QGC / 遥控器人工接管 (F7 · R8 最高优先级)",
+        desc: "飞手通过独立 MAVLink 旁路将 6C 切入 AUTO_LOITER / POSCTL → 网关在 22–24ms 内检测到 nav_state != 14 → 立刻停止下发设定点并锁存 RELEASED 状态，绝不与飞手抢夺控制权。",
+        path: "QGC (MAVLink 旁路) ──▶ 6C 切 Loiter ──▶ gateway R8 (22ms) → RELEASED",
+        color: "#c084fc",
+        highlights: {
+          "node-cam": "dim", "node-marker": "dim", "node-perc": "dim", "node-follow": "dim",
+          "node-gw": "hl-purple", "node-agent": "hl-purple", "node-6c": "hl-purple", "node-qgc": "hl-purple"
+        }
+      }
+    };
+
+    const NODE_DETAILS = {
+      cam: {
+        title: "GF100 工业相机",
+        rows: [
+          ["硬件型号", "GF100 (Realtek 0bda:1376)，720P 60fps UVC 免驱模组"],
+          ["Linux 设备", "当前 VM 为 /dev/video2；树莓派 udev 绑定为 /dev/camera_gf100"],
+          ["关键参数", "640×480 @ MJPG 60fps（必须强制 FOURCC=MJPG，否则退化到 YUYV 10fps）"],
+          ["光学与曝光", "手动调焦拧清后胶带锁死；v4l2-ctl 设 auto_exposure=1 + 50Hz 防闪烁"],
+          ["供电特性", "5V < 100mA，直插树莓派 4B USB 口不会引发欠压降频"]
+        ]
+      },
+      marker: {
+        title: "物理测试靶标与标定板",
+        rows: [
+          ["检测字典", "DICT_4X4_50，物理黑框边长建议 0.15 m（硬板贴平无弯曲）"],
+          ["相机标定", "9×6 棋盘格采 15–25 张，输出 camera_intrinsics.yaml（重投影 < 0.5 px）"],
+          ["卷尺验证", "固定在 0.5 m / 1.0 m / 1.5 m，每档 30 样本对照 solvePnP 的 tvec.z"]
+        ]
+      },
+      perc: {
+        title: "perception_node (C++17 · 已跑通)",
+        rows: [
+          ["代码路径", "/home/xy-shiqi/ws_offboard_control/src/perception/"],
+          ["线程模型", "Capture 线程 + Process 线程 + 单槽最新帧覆盖缓冲（绝不排队积压）"],
+          ["时间戳位置", "cap.grab() 返回后下一行立刻读取 this->now()，不是处理完的时间"],
+          ["版本兼容", "编译期 CV_VERSION_MAJOR/MINOR 兼容 Ubuntu 4.5.4 旧接口与 4.7+ ArucoDetector"],
+          ["实测数据", "GF100 实机已跑通：proc_ms=3.52ms、dropped=0、遮挡静默 0 条消息"]
+        ]
+      },
+      follow: {
+        title: "mission_follow (C++17 · 阶段 2 待建)",
+        rows: [
+          ["代码路径", "/home/xy-shiqi/ws_offboard_control/src/mission_follow/"],
+          ["输入话题", "/perception/marker + /fmu/out/vehicle_local_position"],
+          ["输出话题", "/gateway/cmd (PoseStamped, frame_id=ned)；严禁发任何 /fmu/in/*"],
+          ["核心逻辑", "相机系→FRD→NED 变换 + 悬停点 + kp×偏移 + max_offset 限幅低通"],
+          ["防错约束", "原样透传 marker.header.stamp；丢目标即停发不补发；每条输出 JSON 日志"]
+        ]
+      },
+      gw: {
+        title: "gateway_cmd_whitelist (C++17 · 🔒 v1.0 冻结)",
+        rows: [
+          ["代码路径", "/home/xy-shiqi/ws_offboard_control/src/gateway/（只读冻结，严禁再改）"],
+          ["实测指标", "9/9 GTest；R1–R4 拦截 0.16–0.69ms；人工接管 22–24ms；稳态 RMSE 0.082m/0.065m"],
+          ["真 6C 实测", "已完成 IDLE→PRESTREAM→WAIT_ARM→TAKEOFF(2.5m)→HOLD→LANDING→IDLE 全闭环"],
+          ["启动参数", "真 6C 台架启动需传 -p mode:=live -p feedback_timeout_ms:=3000"]
+        ]
+      },
+      agent: {
+        title: "MicroXRCEAgent & SIH 旁路",
+        rows: [
+          ["启动路径", "/home/xy-shiqi/.local/bin/MicroXRCEAgent（包装脚本，勿直跑裸二进制）"],
+          ["当前 VM", "serial --dev /dev/ttyUSB0 -b 460800（已实测 32–48Hz，暴露 ~1.0s 带宽抖动）"],
+          ["树莓派 4B", "GPIO PL011 /dev/ttyAMA0 @ 921600（彻底摆脱 CH340 与 VMware USB 抖动）"],
+          ["电池旁路", "scripts/sih_battery_shim.py（弥补 PX4 rcS SIH 分支不启 battery_status）"]
+        ]
+      },
+      wire: {
+        title: "物理串口三线连接规范",
+        rows: [
+          ["接口定位", "Pixhawk 6C 正面朝上、箭头朝前时：最右为 Pin 1 (+5V)，最左为 Pin 6 (GND)"],
+          ["严禁事项", "Pin 1 (+5V) 必须悬空绝缘，严禁接入 USB-TTL 或树莓派 5V（防短路/倒灌）"],
+          ["上电前必测", "万用表蜂鸣档确认最左 Pin 6 与 6C USB-C 金属外壳导通，且 TTL 为 3.3V 电平"]
+        ]
+      },
+      "6c": {
+        title: "Pixhawk 6C (STM32H7 · PX4 v1.15.4 SIH)",
+        rows: [
+          ["固件版本", "自编 px4_fmu-v6c_default_v1.15.4.px4（含 simulator_sih + uxrce_dds_client）"],
+          ["关键参数", "SYS_HITL=2, SIH Quadrotor X, UXRCE_DDS_CFG=102(TELEM2), MAV_1_CONFIG=0"],
+          ["参数备份", "/home/xy-shiqi/pixhawk6c_backup.params（原厂 26KB 全量备份已保存）"],
+          ["安全红线", "台架全程无桨、不接电调；所有参数修改均由人手动执行，Agent 禁止操作"]
+        ]
+      },
+      qgc: {
+        title: "QGroundControl v4.4.2 (独立监控旁路)",
+        rows: [
+          ["物理通道", "USB-C (/dev/ttyACM0)，走独立 MAVLink，不干扰 TELEM2 DDS 主控链路"],
+          ["核心作用", "实时观测 Montreal Island 仿真位置/高度/模式、刷固件、执行 F7 人工接管"],
+          ["排错记录", "已清除 Ubuntu 串口双杀手 brltty 与 ModemManager，并升级 VMware USB 3.1"]
+        ]
+      }
+    };
+
+    function setScenario(key) {
+      const sc = SCENARIOS[key];
+      document.querySelectorAll(".sc-btn").forEach(b => b.classList.toggle("active", b.dataset.sc === key));
+      const banner = document.getElementById("sc-banner");
+      banner.style.borderColor = sc.color;
+      banner.innerHTML = `<div><strong style="color:${sc.color}">${sc.title}</strong><div style="margin-top:3px;color:#e2e8f0;">${sc.desc}</div></div><div class="sc-path">${sc.path}</div>`;
+
+      Object.keys(NODE_DETAILS).forEach(id => {
+        const el = document.getElementById("node-" + id);
+        if (!el) return;
+        el.classList.remove("hl-ok", "hl-warn", "hl-orange", "hl-err", "hl-purple", "dim");
+        const cls = sc.highlights["node-" + id];
+        if (cls) el.classList.add(cls);
+      });
+    }
+
+    function selectNode(id) {
+      document.querySelectorAll(".node, .wiring-box").forEach(el => el.classList.remove("selected"));
+      const el = document.getElementById("node-" + id);
+      if (el) el.classList.add("selected");
+      const info = NODE_DETAILS[id];
+      document.getElementById("insp-tag").textContent = "当前：" + info.title;
+      const tbl = document.getElementById("insp-table");
+      tbl.innerHTML = info.rows.map(([k, v]) => `<tr><th>${k}</th><td>${v}</td></tr>`).join("");
+    }
+
+    // Initialize default view
+    setScenario("normal");
+    selectNode("perc");
+  </script>
+</body>
+</html>
