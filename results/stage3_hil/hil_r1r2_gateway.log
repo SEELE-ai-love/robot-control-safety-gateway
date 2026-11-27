@@ -1,0 +1,102 @@
+[1750.911] [INFO] [1795678911.915299273] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":0,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 vehicle_status missing or stale","reason":"initialized"}
+[1750.956] [WARN] [1795678911.960140635] [gateway]: state IDLE -> RELEASED: startup observed armed or Offboard vehicle; refusing automatic takeover
+[1751.961] [INFO] [1795678912.965583980] [gateway]: {"event":"snapshot","mode":"live","state":"RELEASED","nav":14,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"startup observed armed or Offboard vehicle; refusing automatic takeover"}
+[1752.663] [WARN] [1795678913.667677855] [gateway]: state RELEASED -> IDLE: explicit reset verified; returned to IDLE standby
+[1753.012] [INFO] [1795678914.016181231] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":14,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"explicit reset verified; returned to IDLE standby"}
+[1754.061] [INFO] [1795678915.065279524] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":14,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"explicit reset verified; returned to IDLE standby"}
+[1754.546] [WARN] [1795678915.549814101] [gateway]: state IDLE -> PRESTREAM: one-shot takeoff authorization accepted; starting prestream
+[1754.561] [WARN] [1795678915.565476747] [gateway]: state PRESTREAM -> WAIT_ARM: Offboard confirmed in tick
+[1754.611] [INFO] [1795678915.615654221] [gateway]: {"event":"vehicle_command_send","seq":1,"op":"ARM_NORMAL","cmd":400}
+[1755.111] [INFO] [1795678916.115367744] [gateway]: {"event":"snapshot","mode":"live","state":"WAIT_ARM","nav":14,"armed":false,"mission":false,"cmd_op":"ARM_NORMAL","fault":"NONE","action":"NONE","health":"","reason":"Offboard confirmed in tick"}
+[1755.411] [INFO] [1795678916.415412274] [gateway]: {"event":"vehicle_command_send","seq":2,"op":"ARM_NORMAL","cmd":400}
+[1755.457] [WARN] [1795678916.461586985] [gateway]: state WAIT_ARM -> TAKEOFF: Arming confirmed; starting rate-limited takeoff
+[1755.513] [INFO] [1795678916.517260681] [gateway]: {"event":"vehicle_command_reply","seq":1,"op":"ARM_NORMAL","cmd":400,"result":0,"handled":"ignoring stale or unmatched command reply"}
+[1755.513] [INFO] [1795678916.517350070] [gateway]: {"event":"vehicle_command_reply","seq":2,"op":"ARM_NORMAL","cmd":400,"result":0,"handled":"ignoring stale or unmatched command reply"}
+[1756.111] [INFO] [1795678917.115518991] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1757.161] [INFO] [1795678918.165248772] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1758.211] [INFO] [1795678919.215545764] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1759.261] [INFO] [1795678920.265242181] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1760.261] [INFO] [1795678921.265393299] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1761.262] [INFO] [1795678922.265641167] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1761.861] [WARN] [1795678922.865566005] [gateway]: state TAKEOFF -> HOLD: takeoff altitude stabilized; entered airborne HOLD
+[1762.311] [INFO] [1795678923.315211758] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1763.311] [INFO] [1795678924.315264198] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1764.311] [INFO] [1795678925.315597874] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1765.361] [INFO] [1795678926.365238996] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1766.361] [INFO] [1795678927.365506075] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1766.705] [WARN] [1795678927.709207621] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1766.705] [INFO] [1795678927.709353556] [gateway]: {"t":1795678927.709,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1766.805] [INFO] [1795678927.809090783] [gateway]: {"t":1795678927.809,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1766.905] [INFO] [1795678927.909355333] [gateway]: {"t":1795678927.909,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.005] [INFO] [1795678928.009255518] [gateway]: {"t":1795678928.009,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.105] [INFO] [1795678928.109295995] [gateway]: {"t":1795678928.109,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.108] [WARN] [1795678928.112825095] [gateway]: {"t":1795678928.113,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1767.205] [INFO] [1795678928.209323637] [gateway]: {"t":1795678928.209,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.305] [INFO] [1795678928.309085689] [gateway]: {"t":1795678928.309,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.312] [WARN] [1795678928.316059782] [gateway]: {"t":1795678928.316,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1767.361] [INFO] [1795678928.365556901] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1767.405] [INFO] [1795678928.409586993] [gateway]: {"t":1795678928.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.505] [INFO] [1795678928.509135594] [gateway]: {"t":1795678928.509,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.516] [WARN] [1795678928.519538729] [gateway]: {"t":1795678928.520,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1767.605] [INFO] [1795678928.609023453] [gateway]: {"t":1795678928.609,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.705] [INFO] [1795678928.709593506] [gateway]: {"t":1795678928.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.718] [WARN] [1795678928.722442384] [gateway]: {"t":1795678928.722,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1767.805] [INFO] [1795678928.809701720] [gateway]: {"t":1795678928.810,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.905] [INFO] [1795678928.909242376] [gateway]: {"t":1795678928.909,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1767.921] [WARN] [1795678928.925361387] [gateway]: {"t":1795678928.925,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1768.005] [INFO] [1795678929.009762794] [gateway]: {"t":1795678929.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.105] [INFO] [1795678929.109074259] [gateway]: {"t":1795678929.109,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.124] [WARN] [1795678929.128593199] [gateway]: {"t":1795678929.129,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1768.205] [INFO] [1795678929.209298119] [gateway]: {"t":1795678929.209,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.306] [INFO] [1795678929.309195191] [gateway]: {"t":1795678929.309,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.327] [WARN] [1795678929.331286845] [gateway]: {"t":1795678929.331,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1768.361] [INFO] [1795678929.365585518] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1768.405] [INFO] [1795678929.409819407] [gateway]: {"t":1795678929.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.505] [INFO] [1795678929.509370328] [gateway]: {"t":1795678929.509,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.530] [WARN] [1795678929.534437619] [gateway]: {"t":1795678929.534,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1768.605] [INFO] [1795678929.609230195] [gateway]: {"t":1795678929.609,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.706] [INFO] [1795678929.709338036] [gateway]: {"t":1795678929.709,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.733] [WARN] [1795678929.737928262] [gateway]: {"t":1795678929.738,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1768.805] [INFO] [1795678929.809247654] [gateway]: {"t":1795678929.809,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.905] [INFO] [1795678929.909163903] [gateway]: {"t":1795678929.909,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1768.937] [WARN] [1795678929.941416716] [gateway]: {"t":1795678929.941,"event":"reject","mode":"live","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.47}
+[1769.005] [INFO] [1795678930.009530971] [gateway]: {"t":1795678930.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.105] [INFO] [1795678930.109394916] [gateway]: {"t":1795678930.109,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.140] [WARN] [1795678930.144849194] [gateway]: {"t":1795678930.145,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1769.205] [INFO] [1795678930.208991914] [gateway]: {"t":1795678930.209,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.305] [INFO] [1795678930.308964429] [gateway]: {"t":1795678930.309,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.344] [WARN] [1795678930.348290025] [gateway]: {"t":1795678930.348,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1769.405] [INFO] [1795678930.409495646] [gateway]: {"t":1795678930.409,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.411] [INFO] [1795678930.415266365] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1769.505] [INFO] [1795678930.509360698] [gateway]: {"t":1795678930.509,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.547] [WARN] [1795678930.551388604] [gateway]: {"t":1795678930.551,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1769.605] [INFO] [1795678930.609362193] [gateway]: {"t":1795678930.609,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.705] [INFO] [1795678930.709680371] [gateway]: {"t":1795678930.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.750] [WARN] [1795678930.754728027] [gateway]: {"t":1795678930.755,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1769.805] [INFO] [1795678930.809436531] [gateway]: {"t":1795678930.809,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.905] [INFO] [1795678930.909110684] [gateway]: {"t":1795678930.909,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1769.953] [WARN] [1795678930.957605856] [gateway]: {"t":1795678930.958,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1770.005] [INFO] [1795678931.009327049] [gateway]: {"t":1795678931.009,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.105] [INFO] [1795678931.109370906] [gateway]: {"t":1795678931.109,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.156] [WARN] [1795678931.160929857] [gateway]: {"t":1795678931.161,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1770.205] [INFO] [1795678931.209453176] [gateway]: {"t":1795678931.209,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.305] [INFO] [1795678931.309007622] [gateway]: {"t":1795678931.309,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.359] [WARN] [1795678931.363731931] [gateway]: {"t":1795678931.364,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1770.405] [INFO] [1795678931.409399143] [gateway]: {"t":1795678931.409,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.411] [INFO] [1795678931.415322180] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1770.505] [INFO] [1795678931.509277417] [gateway]: {"t":1795678931.509,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.562] [WARN] [1795678931.566729551] [gateway]: {"t":1795678931.567,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1770.605] [INFO] [1795678931.609485874] [gateway]: {"t":1795678931.609,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.705] [INFO] [1795678931.709231523] [gateway]: {"t":1795678931.709,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.765] [WARN] [1795678931.769023919] [gateway]: {"t":1795678931.769,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1770.805] [INFO] [1795678931.809596825] [gateway]: {"t":1795678931.810,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.905] [INFO] [1795678931.909513092] [gateway]: {"t":1795678931.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1770.968] [WARN] [1795678931.972189225] [gateway]: {"t":1795678931.972,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.47}
+[1771.005] [INFO] [1795678932.009111732] [gateway]: {"t":1795678932.009,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1771.105] [INFO] [1795678932.109472314] [gateway]: {"t":1795678932.109,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.12,"y":0.51,"z":-2.47}
+[1771.412] [INFO] [1795678932.415694653] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1772.111] [WARN] [1795678933.115534447] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1772.411] [INFO] [1795678933.415712710] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1772.551] [WARN] [1795678933.555154485] [gateway]: state HOLD -> LANDING: explicit land request approved; handing off to PX4 Land
+[1772.561] [INFO] [1795678933.565593222] [gateway]: {"event":"vehicle_command_send","seq":3,"op":"HANDOFF_LAND","cmd":21}
+[1772.616] [INFO] [1795678933.619690779] [gateway]: {"event":"vehicle_command_reply","seq":3,"op":"HANDOFF_LAND","cmd":21,"result":0,"handled":"command accepted; waiting for actual PX4 state confirmation"}

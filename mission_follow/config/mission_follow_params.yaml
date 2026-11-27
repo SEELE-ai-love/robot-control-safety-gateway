@@ -1,0 +1,12 @@
+mission_follow_node:
+  ros__parameters:
+    kp_xy: 0.80              # Horizontal proportional gain (m_target / m_marker_offset)
+    kp_z: 0.50               # Vertical proportional gain
+    target_dist_m: 1.00      # Desired forward distance from camera to marker (m)
+    max_offset_xy_m: 1.50    # Horizontal clamp around hover anchor (m)
+    max_offset_z_m: 1.00     # Vertical clamp around hover anchor (m)
+    lpf_alpha: 0.35          # First-order low-pass filter on offset (0<alpha<=1, smaller=smoother)
+    min_depth_m: 0.10        # Sanity lower bound for camera Z (m)
+    max_depth_m: 6.00        # Sanity upper bound for camera Z (m)
+    reanchor_gap_s: 2.0      # Re-capture hover anchor if marker was absent for > 2s
+    use_yaw_rotation: true   # Rotate FRD horizontal offset by current vehicle yaw into NED

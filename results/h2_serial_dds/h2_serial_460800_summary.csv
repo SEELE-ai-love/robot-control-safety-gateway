@@ -1,0 +1,7 @@
+topic,avg_hz,min_dt_s,max_dt_s,std_dt_s,bw_mean,bw_msg_size
+/fmu/out/vehicle_local_position,32.468,0.009s,1.000s,0.11979s,"12.37 KB/s from 60 messages",size
+/fmu/out/vehicle_status,N/A,N/A,N/A,N/A,"329 B/s from 2 messages",size
+/fmu/out/vehicle_attitude,48.586,0.001s,0.988s,0.08014s,"3.82 KB/s from 50 messages",size
+/fmu/out/vehicle_odometry,40.072,0.009s,0.993s,0.08817s,"7.41 KB/s from 47 messages",size
+/fmu/out/battery_status,N/A,N/A,N/A,N/A,"N/A",N/A
+/fmu/out/timesync_status,2.541,0.013s,1.005s,0.46797s,"92 B/s from 4 messages",size

@@ -1,0 +1,78 @@
+{
+  "F2_rounds": [
+    {
+      "round": 1,
+      "passed": true,
+      "detect_ms": 1269.8,
+      "evidence": "[WARN] [1795257540.062126783] [gateway]: {\"t\":1795257540.062,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R4\",\"reason\":\"stale stamp\",\"x\":0.60,\"y\":0.00,\"z\":-2.30}"
+    },
+    {
+      "round": 2,
+      "passed": true,
+      "detect_ms": 1149.3,
+      "evidence": "[WARN] [1795257546.118591297] [gateway]: {\"t\":1795257546.119,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R4\",\"reason\":\"stale stamp\",\"x\":0.60,\"y\":0.00,\"z\":-2.30}"
+    }
+  ],
+  "F3_rounds": [
+    {
+      "round": 1,
+      "passed": true,
+      "details": {
+        "R1_NaN": {
+          "passed": true,
+          "detect_ms": 1488.7,
+          "evidence": "[WARN] [1795257541.805406853] [gateway]: {\"t\":1795257541.805,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R1\",\"reason\":\"NaN or Inf\",\"x\":-nan,\"y\":0.00,\"z\":-2.30}"
+        },
+        "R2_Fence": {
+          "passed": true,
+          "detect_ms": 1216.3,
+          "evidence": "[WARN] [1795257543.277246850] [gateway]: {\"t\":1795257543.277,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R2\",\"reason\":\"outside horizontal fence\",\"x\":50.00,\"y\":0.00,\"z\":-2.30}"
+        },
+        "R3_Jump": {
+          "passed": true,
+          "detect_ms": 1193.6,
+          "evidence": "[WARN] [1795257544.724124519] [gateway]: {\"t\":1795257544.724,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R3\",\"reason\":\"speed too high\",\"x\":8.00,\"y\":8.00,\"z\":-2.30}"
+        }
+      }
+    },
+    {
+      "round": 2,
+      "passed": true,
+      "details": {
+        "R1_NaN": {
+          "passed": true,
+          "detect_ms": 1377.9,
+          "evidence": "[WARN] [1795257547.753908284] [gateway]: {\"t\":1795257547.754,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R1\",\"reason\":\"NaN or Inf\",\"x\":-nan,\"y\":0.00,\"z\":-2.30}"
+        },
+        "R2_Fence": {
+          "passed": true,
+          "detect_ms": 2786.4,
+          "evidence": "[WARN] [1795257550.790769103] [gateway]: {\"t\":1795257550.791,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R2\",\"reason\":\"outside horizontal fence\",\"x\":50.00,\"y\":0.00,\"z\":-2.30}"
+        },
+        "R3_Jump": {
+          "passed": true,
+          "detect_ms": 1170.1,
+          "evidence": "[WARN] [1795257552.200700641] [gateway]: {\"t\":1795257552.201,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R3\",\"reason\":\"speed too high\",\"x\":8.00,\"y\":8.00,\"z\":-2.30}"
+        }
+      }
+    }
+  ],
+  "R2_F6": {
+    "passed": true,
+    "detect_ms": 654.2,
+    "recover_s": 6.32,
+    "evidence": "[WARN] [1795257554.611866901] [gateway]: state HOLD -> FAULT: R6 failsafe_flags missing or stale"
+  },
+  "R2_F4": {
+    "passed": true,
+    "detect_ms": 629.9,
+    "recover_s": 13.66,
+    "evidence": "[WARN] [1795257574.908671268] [gateway]: state HOLD -> FAULT: R6 vehicle_status missing or stale"
+  },
+  "R2_F5": {
+    "passed": true,
+    "detect_ms": 547.8,
+    "recover_s": 11.62,
+    "evidence": "[WARN] [1795257610.709705915] [gateway]: state HOLD -> FAULT: R6 failsafe_flags missing or stale"
+  }
+}

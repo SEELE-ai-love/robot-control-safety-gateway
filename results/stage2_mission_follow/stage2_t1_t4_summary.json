@@ -1,0 +1,50 @@
+{
+  "boundary_zero_fmu_in_pub": true,
+  "T1_visual_follow": {
+    "pass": true,
+    "calibrated_true": true,
+    "cmd_pub_count": 241,
+    "reject_count": 0,
+    "start_pos_ned": [
+      0,
+      0,
+      0
+    ],
+    "end_pos_ned": [
+      0,
+      0,
+      0
+    ],
+    "horizontal_displacement_m": 0.448,
+    "start_pos_ned_from_anchor": [
+      -0.263,
+      0.094,
+      -3.646
+    ],
+    "end_pos_ned_from_post_t1_anchor": [
+      -0.458,
+      0.497,
+      -3.646
+    ],
+    "pipeline_age_ms_median": 2.03,
+    "pipeline_age_ms_max": 3.55
+  },
+  "T2_occlusion_r5_hold": {
+    "pass": true,
+    "r5_detect_ms_after_last_cmd": 1016.4,
+    "transition_line": "[WARN] [1795677497.208579183] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled"
+  },
+  "T3_stream_loss_r5_hold": {
+    "pass": true,
+    "grab_error_logged": true,
+    "perception_node_alive": true,
+    "r5_detect_ms_after_last_cmd": 1001.2
+  },
+  "T4_delay_1000ms_r4_reject": {
+    "pass": true,
+    "r4_reject_count": 31,
+    "sample_cmd_age_ms": 1002.59,
+    "gateway_state_stayed": "HOLD",
+    "sample_r4_line": "[WARN] [1795677514.185841687] [gateway]: {\"t\":1795677514.186,\"event\":\"reject\",\"mode\":\"Live\",\"rule\":\"R4\",\"reason\":\"stale stamp\",\"x\":-0.34,\"y\":0.40,\"z\":-3.31}"
+  }
+}

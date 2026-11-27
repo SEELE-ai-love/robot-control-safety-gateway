@@ -1,0 +1,6 @@
+Manual Physical F9/F10 Lab Summary (2026-11-26T17:59:02+08:00)
+F9_physical_unplug_detect_ms=NA
+F9_physical_replug_recover_s=2.03
+F9_transition_line=NA
+F10_power_cycle_detect_ms=2405
+F10_power_cycle_full_recover_s=2.41

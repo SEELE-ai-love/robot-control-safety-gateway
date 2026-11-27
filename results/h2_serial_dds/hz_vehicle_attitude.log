@@ -1,0 +1,5 @@
+WARNING: topic [/fmu/out/vehicle_attitude] does not appear to be published yet
+average rate: 36.647
+	min: 0.004s max: 0.988s std dev: 0.11245s window: 74
+average rate: 48.586
+	min: 0.001s max: 0.988s std dev: 0.08014s window: 147

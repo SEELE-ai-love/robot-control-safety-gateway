@@ -1,0 +1,23 @@
+/mission_follow_node
+  Subscribers:
+    /fmu/out/vehicle_attitude: px4_msgs/msg/VehicleAttitude
+    /fmu/out/vehicle_local_position: px4_msgs/msg/VehicleLocalPosition
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /perception/marker: geometry_msgs/msg/PoseStamped
+  Publishers:
+    /gateway/cmd: geometry_msgs/msg/PoseStamped
+    /parameter_events: rcl_interfaces/msg/ParameterEvent
+    /rosout: rcl_interfaces/msg/Log
+  Service Servers:
+    /mission_follow_node/describe_parameters: rcl_interfaces/srv/DescribeParameters
+    /mission_follow_node/get_parameter_types: rcl_interfaces/srv/GetParameterTypes
+    /mission_follow_node/get_parameters: rcl_interfaces/srv/GetParameters
+    /mission_follow_node/list_parameters: rcl_interfaces/srv/ListParameters
+    /mission_follow_node/set_parameters: rcl_interfaces/srv/SetParameters
+    /mission_follow_node/set_parameters_atomically: rcl_interfaces/srv/SetParametersAtomically
+  Service Clients:
+
+  Action Servers:
+
+  Action Clients:
+

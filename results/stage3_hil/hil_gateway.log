@@ -1,0 +1,828 @@
+[1553.689] [INFO] [1795678714.693064155] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":0,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 position missing, invalid or stale","reason":"initialized"}
+[1554.739] [INFO] [1795678715.743248810] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":0,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 vehicle_status missing or stale","reason":"initialized"}
+[1555.789] [INFO] [1795678716.792943796] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"initialized"}
+[1556.789] [INFO] [1795678717.793436434] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"initialized"}
+[1557.414] [WARN] [1795678718.418486473] [gateway]: state IDLE -> PRESTREAM: one-shot takeoff authorization accepted; starting prestream
+[1557.839] [INFO] [1795678718.843289405] [gateway]: {"event":"snapshot","mode":"live","state":"PRESTREAM","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"one-shot takeoff authorization accepted; starting prestream"}
+[1558.639] [INFO] [1795678719.643203163] [gateway]: {"event":"vehicle_command_send","seq":1,"op":"ENTER_OFFBOARD","cmd":176}
+[1558.889] [INFO] [1795678719.893245406] [gateway]: {"event":"snapshot","mode":"live","state":"PRESTREAM","nav":4,"armed":false,"mission":false,"cmd_op":"ENTER_OFFBOARD","fault":"NONE","action":"NONE","health":"","reason":"one-shot takeoff authorization accepted; starting prestream"}
+[1559.439] [INFO] [1795678720.443081093] [gateway]: {"event":"vehicle_command_send","seq":2,"op":"ENTER_OFFBOARD","cmd":176}
+[1559.669] [WARN] [1795678720.673715541] [gateway]: state PRESTREAM -> WAIT_ARM: Offboard confirmed
+[1559.689] [INFO] [1795678720.693183629] [gateway]: {"event":"vehicle_command_send","seq":3,"op":"ARM_NORMAL","cmd":400}
+[1559.742] [WARN] [1795678720.746636112] [gateway]: state WAIT_ARM -> TAKEOFF: Arming confirmed; starting rate-limited takeoff
+[1559.749] [INFO] [1795678720.753128437] [gateway]: {"event":"vehicle_command_reply","seq":2,"op":"ENTER_OFFBOARD","cmd":176,"result":0,"handled":"ignoring stale or unmatched command reply"}
+[1559.749] [INFO] [1795678720.753262255] [gateway]: {"event":"vehicle_command_reply","seq":3,"op":"ARM_NORMAL","cmd":400,"result":0,"handled":"ignoring stale or unmatched command reply"}
+[1559.939] [INFO] [1795678720.943076752] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1560.989] [INFO] [1795678721.992878505] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1561.989] [INFO] [1795678722.993085912] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1563.039] [INFO] [1795678724.043034359] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1564.039] [INFO] [1795678725.043126997] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1565.088] [INFO] [1795678726.092908231] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1566.139] [INFO] [1795678727.143044430] [gateway]: {"event":"snapshot","mode":"live","state":"TAKEOFF","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"Arming confirmed; starting rate-limited takeoff"}
+[1566.889] [WARN] [1795678727.893030470] [gateway]: state TAKEOFF -> HOLD: takeoff altitude stabilized; entered airborne HOLD
+[1567.189] [INFO] [1795678728.193016673] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1568.239] [INFO] [1795678729.242952121] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1569.239] [INFO] [1795678730.243036689] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1570.239] [INFO] [1795678731.243063380] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"takeoff altitude stabilized; entered airborne HOLD"}
+[1570.643] [WARN] [1795678731.647721763] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1570.643] [INFO] [1795678731.647825666] [gateway]: {"t":1795678731.648,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.54}
+[1570.674] [INFO] [1795678731.677959682] [gateway]: {"t":1795678731.678,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.55}
+[1570.706] [INFO] [1795678731.710703443] [gateway]: {"t":1795678731.711,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.55}
+[1570.740] [INFO] [1795678731.744647015] [gateway]: {"t":1795678731.745,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.773] [INFO] [1795678731.777182641] [gateway]: {"t":1795678731.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.806] [INFO] [1795678731.810763641] [gateway]: {"t":1795678731.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.840] [INFO] [1795678731.844030173] [gateway]: {"t":1795678731.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.872] [INFO] [1795678731.876886355] [gateway]: {"t":1795678731.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.906] [INFO] [1795678731.910377186] [gateway]: {"t":1795678731.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.940] [INFO] [1795678731.943844173] [gateway]: {"t":1795678731.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1570.973] [INFO] [1795678731.977393572] [gateway]: {"t":1795678731.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1571.006] [INFO] [1795678732.010270366] [gateway]: {"t":1795678732.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1571.040] [INFO] [1795678732.044127704] [gateway]: {"t":1795678732.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.56}
+[1571.073] [INFO] [1795678732.077224218] [gateway]: {"t":1795678732.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.106] [INFO] [1795678732.110481250] [gateway]: {"t":1795678732.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.140] [INFO] [1795678732.143968210] [gateway]: {"t":1795678732.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.173] [INFO] [1795678732.177128382] [gateway]: {"t":1795678732.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.206] [INFO] [1795678732.210319783] [gateway]: {"t":1795678732.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.239] [INFO] [1795678732.243240721] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1571.240] [INFO] [1795678732.244044193] [gateway]: {"t":1795678732.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.273] [INFO] [1795678732.276948240] [gateway]: {"t":1795678732.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.306] [INFO] [1795678732.310336917] [gateway]: {"t":1795678732.310,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.340] [INFO] [1795678732.344124675] [gateway]: {"t":1795678732.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.373] [INFO] [1795678732.377267576] [gateway]: {"t":1795678732.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.406] [INFO] [1795678732.410321120] [gateway]: {"t":1795678732.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.440] [INFO] [1795678732.444284855] [gateway]: {"t":1795678732.444,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.473] [INFO] [1795678732.477066553] [gateway]: {"t":1795678732.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.506] [INFO] [1795678732.510943224] [gateway]: {"t":1795678732.511,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.540] [INFO] [1795678732.543947439] [gateway]: {"t":1795678732.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.573] [INFO] [1795678732.576997367] [gateway]: {"t":1795678732.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.606] [INFO] [1795678732.610264819] [gateway]: {"t":1795678732.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.640] [INFO] [1795678732.644248101] [gateway]: {"t":1795678732.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.673] [INFO] [1795678732.677665542] [gateway]: {"t":1795678732.678,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.706] [INFO] [1795678732.710681447] [gateway]: {"t":1795678732.711,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.739] [INFO] [1795678732.743819388] [gateway]: {"t":1795678732.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.772] [INFO] [1795678732.776908648] [gateway]: {"t":1795678732.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.806] [INFO] [1795678732.810314357] [gateway]: {"t":1795678732.810,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.839] [INFO] [1795678732.843773765] [gateway]: {"t":1795678732.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.873] [INFO] [1795678732.877028003] [gateway]: {"t":1795678732.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.905] [INFO] [1795678732.909921510] [gateway]: {"t":1795678732.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.939] [INFO] [1795678732.943847854] [gateway]: {"t":1795678732.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1571.972] [INFO] [1795678732.976876023] [gateway]: {"t":1795678732.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.006] [INFO] [1795678733.010313001] [gateway]: {"t":1795678733.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.039] [INFO] [1795678733.043854719] [gateway]: {"t":1795678733.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.072] [INFO] [1795678733.076847436] [gateway]: {"t":1795678733.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.106] [INFO] [1795678733.110230598] [gateway]: {"t":1795678733.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.139] [INFO] [1795678733.143705592] [gateway]: {"t":1795678733.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.173] [INFO] [1795678733.177114302] [gateway]: {"t":1795678733.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.205] [INFO] [1795678733.209800790] [gateway]: {"t":1795678733.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.240] [INFO] [1795678733.244079246] [gateway]: {"t":1795678733.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.273] [INFO] [1795678733.277193890] [gateway]: {"t":1795678733.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.289] [INFO] [1795678733.293049022] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1572.306] [INFO] [1795678733.310309435] [gateway]: {"t":1795678733.310,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.339] [INFO] [1795678733.343928416] [gateway]: {"t":1795678733.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.373] [INFO] [1795678733.377124751] [gateway]: {"t":1795678733.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.406] [INFO] [1795678733.409999530] [gateway]: {"t":1795678733.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.439] [INFO] [1795678733.443729536] [gateway]: {"t":1795678733.444,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.472] [INFO] [1795678733.476718026] [gateway]: {"t":1795678733.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.506] [INFO] [1795678733.510447312] [gateway]: {"t":1795678733.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.539] [INFO] [1795678733.543848728] [gateway]: {"t":1795678733.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.573] [INFO] [1795678733.577048500] [gateway]: {"t":1795678733.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.606] [INFO] [1795678733.610178813] [gateway]: {"t":1795678733.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.640] [INFO] [1795678733.644269379] [gateway]: {"t":1795678733.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.673] [INFO] [1795678733.677428073] [gateway]: {"t":1795678733.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.02,"y":0.25,"z":-2.57}
+[1572.706] [INFO] [1795678733.709997587] [gateway]: {"t":1795678733.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.01,"y":0.25,"z":-2.57}
+[1572.740] [INFO] [1795678733.744504056] [gateway]: {"t":1795678733.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.01,"y":0.25,"z":-2.57}
+[1572.773] [INFO] [1795678733.777077134] [gateway]: {"t":1795678733.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.01,"y":0.25,"z":-2.57}
+[1572.806] [INFO] [1795678733.810553730] [gateway]: {"t":1795678733.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.01,"y":0.25,"z":-2.57}
+[1572.839] [INFO] [1795678733.843423218] [gateway]: {"t":1795678733.843,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.01,"y":0.25,"z":-2.57}
+[1572.873] [INFO] [1795678733.877135723] [gateway]: {"t":1795678733.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.00,"y":0.25,"z":-2.57}
+[1572.906] [INFO] [1795678733.910199963] [gateway]: {"t":1795678733.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":-0.00,"y":0.25,"z":-2.57}
+[1572.940] [INFO] [1795678733.944147930] [gateway]: {"t":1795678733.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.00,"y":0.25,"z":-2.57}
+[1572.973] [INFO] [1795678733.977423287] [gateway]: {"t":1795678733.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.00,"y":0.25,"z":-2.57}
+[1573.006] [INFO] [1795678734.010058642] [gateway]: {"t":1795678734.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.01,"y":0.26,"z":-2.57}
+[1573.039] [INFO] [1795678734.043777975] [gateway]: {"t":1795678734.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.01,"y":0.26,"z":-2.57}
+[1573.073] [INFO] [1795678734.077067550] [gateway]: {"t":1795678734.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.01,"y":0.26,"z":-2.57}
+[1573.106] [INFO] [1795678734.110472038] [gateway]: {"t":1795678734.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.01,"y":0.26,"z":-2.57}
+[1573.139] [INFO] [1795678734.143885942] [gateway]: {"t":1795678734.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.02,"y":0.26,"z":-2.57}
+[1573.173] [INFO] [1795678734.177177169] [gateway]: {"t":1795678734.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.02,"y":0.26,"z":-2.57}
+[1573.206] [INFO] [1795678734.210440913] [gateway]: {"t":1795678734.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.02,"y":0.26,"z":-2.57}
+[1573.239] [INFO] [1795678734.243635476] [gateway]: {"t":1795678734.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.02,"y":0.26,"z":-2.57}
+[1573.273] [INFO] [1795678734.277539450] [gateway]: {"t":1795678734.278,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.02,"y":0.26,"z":-2.57}
+[1573.306] [INFO] [1795678734.310051039] [gateway]: {"t":1795678734.310,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.03,"y":0.26,"z":-2.57}
+[1573.339] [INFO] [1795678734.342926314] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1573.339] [INFO] [1795678734.343760183] [gateway]: {"t":1795678734.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.03,"y":0.27,"z":-2.57}
+[1573.373] [INFO] [1795678734.377123906] [gateway]: {"t":1795678734.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.03,"y":0.27,"z":-2.57}
+[1573.406] [INFO] [1795678734.410344925] [gateway]: {"t":1795678734.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.04,"y":0.27,"z":-2.57}
+[1573.440] [INFO] [1795678734.444417203] [gateway]: {"t":1795678734.444,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.04,"y":0.27,"z":-2.57}
+[1573.473] [INFO] [1795678734.477444531] [gateway]: {"t":1795678734.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.04,"y":0.27,"z":-2.57}
+[1573.506] [INFO] [1795678734.510384847] [gateway]: {"t":1795678734.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.04,"y":0.27,"z":-2.57}
+[1573.539] [INFO] [1795678734.543630550] [gateway]: {"t":1795678734.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.05,"y":0.27,"z":-2.57}
+[1573.572] [INFO] [1795678734.576767621] [gateway]: {"t":1795678734.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.05,"y":0.27,"z":-2.57}
+[1573.605] [INFO] [1795678734.609903340] [gateway]: {"t":1795678734.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.05,"y":0.27,"z":-2.57}
+[1573.640] [INFO] [1795678734.644002339] [gateway]: {"t":1795678734.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.05,"y":0.28,"z":-2.57}
+[1573.672] [INFO] [1795678734.676904724] [gateway]: {"t":1795678734.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.06,"y":0.28,"z":-2.57}
+[1573.706] [INFO] [1795678734.710326554] [gateway]: {"t":1795678734.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.06,"y":0.28,"z":-2.57}
+[1573.739] [INFO] [1795678734.743507437] [gateway]: {"t":1795678734.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.06,"y":0.28,"z":-2.57}
+[1573.773] [INFO] [1795678734.777171988] [gateway]: {"t":1795678734.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.06,"y":0.28,"z":-2.57}
+[1573.806] [INFO] [1795678734.810812094] [gateway]: {"t":1795678734.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.07,"y":0.28,"z":-2.57}
+[1573.839] [INFO] [1795678734.843876390] [gateway]: {"t":1795678734.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.07,"y":0.28,"z":-2.57}
+[1573.873] [INFO] [1795678734.877109199] [gateway]: {"t":1795678734.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.07,"y":0.28,"z":-2.57}
+[1573.905] [INFO] [1795678734.909735281] [gateway]: {"t":1795678734.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.08,"y":0.29,"z":-2.57}
+[1573.939] [INFO] [1795678734.943339180] [gateway]: {"t":1795678734.943,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.08,"y":0.29,"z":-2.57}
+[1573.973] [INFO] [1795678734.977315059] [gateway]: {"t":1795678734.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.08,"y":0.29,"z":-2.57}
+[1574.006] [INFO] [1795678735.010263953] [gateway]: {"t":1795678735.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.09,"y":0.29,"z":-2.57}
+[1574.040] [INFO] [1795678735.044021052] [gateway]: {"t":1795678735.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.09,"y":0.29,"z":-2.57}
+[1574.072] [INFO] [1795678735.076549879] [gateway]: {"t":1795678735.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.09,"y":0.29,"z":-2.57}
+[1574.106] [INFO] [1795678735.110376678] [gateway]: {"t":1795678735.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.09,"y":0.29,"z":-2.57}
+[1574.140] [INFO] [1795678735.143912225] [gateway]: {"t":1795678735.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.10,"y":0.29,"z":-2.57}
+[1574.173] [INFO] [1795678735.177149488] [gateway]: {"t":1795678735.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.10,"y":0.30,"z":-2.57}
+[1574.206] [INFO] [1795678735.210204784] [gateway]: {"t":1795678735.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.10,"y":0.30,"z":-2.57}
+[1574.239] [INFO] [1795678735.243317926] [gateway]: {"t":1795678735.243,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.11,"y":0.30,"z":-2.57}
+[1574.272] [INFO] [1795678735.276635617] [gateway]: {"t":1795678735.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.11,"y":0.30,"z":-2.57}
+[1574.306] [INFO] [1795678735.310492794] [gateway]: {"t":1795678735.310,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.11,"y":0.30,"z":-2.57}
+[1574.339] [INFO] [1795678735.343391917] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1574.340] [INFO] [1795678735.343905471] [gateway]: {"t":1795678735.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.12,"y":0.30,"z":-2.57}
+[1574.375] [INFO] [1795678735.378226009] [gateway]: {"t":1795678735.378,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.12,"y":0.30,"z":-2.57}
+[1574.406] [INFO] [1795678735.410289141] [gateway]: {"t":1795678735.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.12,"y":0.31,"z":-2.57}
+[1574.441] [INFO] [1795678735.445410034] [gateway]: {"t":1795678735.445,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.13,"y":0.31,"z":-2.57}
+[1574.474] [INFO] [1795678735.478142009] [gateway]: {"t":1795678735.478,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.13,"y":0.31,"z":-2.57}
+[1574.506] [INFO] [1795678735.510829580] [gateway]: {"t":1795678735.511,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.13,"y":0.31,"z":-2.57}
+[1574.540] [INFO] [1795678735.544410632] [gateway]: {"t":1795678735.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.14,"y":0.31,"z":-2.57}
+[1574.572] [INFO] [1795678735.576780514] [gateway]: {"t":1795678735.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.14,"y":0.31,"z":-2.57}
+[1574.606] [INFO] [1795678735.610133202] [gateway]: {"t":1795678735.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.14,"y":0.31,"z":-2.57}
+[1574.640] [INFO] [1795678735.644420927] [gateway]: {"t":1795678735.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.15,"y":0.32,"z":-2.57}
+[1574.673] [INFO] [1795678735.677317626] [gateway]: {"t":1795678735.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.15,"y":0.32,"z":-2.57}
+[1574.706] [INFO] [1795678735.710245384] [gateway]: {"t":1795678735.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.15,"y":0.32,"z":-2.57}
+[1574.739] [INFO] [1795678735.743797462] [gateway]: {"t":1795678735.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.16,"y":0.32,"z":-2.57}
+[1574.773] [INFO] [1795678735.776955850] [gateway]: {"t":1795678735.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.16,"y":0.32,"z":-2.57}
+[1574.806] [INFO] [1795678735.810309250] [gateway]: {"t":1795678735.810,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.16,"y":0.32,"z":-2.57}
+[1574.841] [INFO] [1795678735.844480659] [gateway]: {"t":1795678735.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.17,"y":0.32,"z":-2.57}
+[1574.872] [INFO] [1795678735.876856020] [gateway]: {"t":1795678735.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.17,"y":0.33,"z":-2.57}
+[1574.906] [INFO] [1795678735.910323561] [gateway]: {"t":1795678735.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.17,"y":0.33,"z":-2.57}
+[1574.939] [INFO] [1795678735.943515921] [gateway]: {"t":1795678735.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.18,"y":0.33,"z":-2.57}
+[1574.973] [INFO] [1795678735.977328213] [gateway]: {"t":1795678735.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.18,"y":0.33,"z":-2.57}
+[1575.007] [INFO] [1795678736.011354955] [gateway]: {"t":1795678736.011,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.18,"y":0.33,"z":-2.57}
+[1575.040] [INFO] [1795678736.044266328] [gateway]: {"t":1795678736.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.19,"y":0.33,"z":-2.57}
+[1575.072] [INFO] [1795678736.076778530] [gateway]: {"t":1795678736.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.19,"y":0.34,"z":-2.57}
+[1575.106] [INFO] [1795678736.110202667] [gateway]: {"t":1795678736.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.19,"y":0.34,"z":-2.58}
+[1575.140] [INFO] [1795678736.144069646] [gateway]: {"t":1795678736.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.20,"y":0.34,"z":-2.58}
+[1575.173] [INFO] [1795678736.177100992] [gateway]: {"t":1795678736.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.20,"y":0.34,"z":-2.58}
+[1575.206] [INFO] [1795678736.210281275] [gateway]: {"t":1795678736.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.21,"y":0.34,"z":-2.58}
+[1575.240] [INFO] [1795678736.243954314] [gateway]: {"t":1795678736.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.21,"y":0.34,"z":-2.58}
+[1575.273] [INFO] [1795678736.277122044] [gateway]: {"t":1795678736.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.21,"y":0.35,"z":-2.58}
+[1575.306] [INFO] [1795678736.310719833] [gateway]: {"t":1795678736.311,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.22,"y":0.35,"z":-2.58}
+[1575.339] [INFO] [1795678736.343885790] [gateway]: {"t":1795678736.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.22,"y":0.35,"z":-2.58}
+[1575.373] [INFO] [1795678736.377031970] [gateway]: {"t":1795678736.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.22,"y":0.35,"z":-2.58}
+[1575.388] [INFO] [1795678736.392612340] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1575.406] [INFO] [1795678736.410081830] [gateway]: {"t":1795678736.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.35,"z":-2.58}
+[1575.439] [INFO] [1795678736.443699517] [gateway]: {"t":1795678736.444,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.35,"z":-2.58}
+[1575.473] [INFO] [1795678736.477239979] [gateway]: {"t":1795678736.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.36,"z":-2.58}
+[1575.506] [INFO] [1795678736.510380238] [gateway]: {"t":1795678736.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.36,"z":-2.58}
+[1575.540] [INFO] [1795678736.543898599] [gateway]: {"t":1795678736.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.36,"z":-2.58}
+[1575.573] [INFO] [1795678736.577628323] [gateway]: {"t":1795678736.578,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.25,"y":0.36,"z":-2.58}
+[1575.606] [INFO] [1795678736.610544366] [gateway]: {"t":1795678736.611,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.25,"y":0.36,"z":-2.58}
+[1575.640] [INFO] [1795678736.644090339] [gateway]: {"t":1795678736.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.26,"y":0.36,"z":-2.58}
+[1575.673] [INFO] [1795678736.677018022] [gateway]: {"t":1795678736.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.26,"y":0.37,"z":-2.58}
+[1575.706] [INFO] [1795678736.710666313] [gateway]: {"t":1795678736.711,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.27,"y":0.37,"z":-2.58}
+[1575.740] [INFO] [1795678736.744816950] [gateway]: {"t":1795678736.745,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.27,"y":0.37,"z":-2.58}
+[1575.773] [INFO] [1795678736.777666749] [gateway]: {"t":1795678736.778,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.27,"y":0.37,"z":-2.58}
+[1575.806] [INFO] [1795678736.810703568] [gateway]: {"t":1795678736.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.37,"z":-2.58}
+[1575.841] [INFO] [1795678736.845189266] [gateway]: {"t":1795678736.845,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.38,"z":-2.58}
+[1575.873] [INFO] [1795678736.876975748] [gateway]: {"t":1795678736.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.38,"z":-2.58}
+[1575.906] [INFO] [1795678736.910399954] [gateway]: {"t":1795678736.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.29,"y":0.38,"z":-2.58}
+[1575.941] [INFO] [1795678736.945284752] [gateway]: {"t":1795678736.945,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.30,"y":0.38,"z":-2.58}
+[1575.972] [INFO] [1795678736.976915559] [gateway]: {"t":1795678736.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.30,"y":0.38,"z":-2.58}
+[1576.007] [INFO] [1795678737.010932158] [gateway]: {"t":1795678737.011,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.30,"y":0.39,"z":-2.58}
+[1576.039] [INFO] [1795678737.043802450] [gateway]: {"t":1795678737.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.39,"z":-2.58}
+[1576.073] [INFO] [1795678737.077576813] [gateway]: {"t":1795678737.078,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.39,"z":-2.58}
+[1576.106] [INFO] [1795678737.110538045] [gateway]: {"t":1795678737.111,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.32,"y":0.39,"z":-2.58}
+[1576.140] [INFO] [1795678737.144624039] [gateway]: {"t":1795678737.145,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.32,"y":0.39,"z":-2.58}
+[1576.173] [INFO] [1795678737.176968906] [gateway]: {"t":1795678737.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.40,"z":-2.58}
+[1576.206] [INFO] [1795678737.210697193] [gateway]: {"t":1795678737.211,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.40,"z":-2.58}
+[1576.239] [INFO] [1795678737.243825195] [gateway]: {"t":1795678737.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.40,"z":-2.58}
+[1576.273] [INFO] [1795678737.277232656] [gateway]: {"t":1795678737.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.40,"z":-2.58}
+[1576.306] [INFO] [1795678737.310637733] [gateway]: {"t":1795678737.311,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.35,"y":0.40,"z":-2.58}
+[1576.340] [INFO] [1795678737.344652232] [gateway]: {"t":1795678737.345,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.35,"y":0.41,"z":-2.58}
+[1576.373] [INFO] [1795678737.377365298] [gateway]: {"t":1795678737.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.35,"y":0.41,"z":-2.58}
+[1576.388] [INFO] [1795678737.392822676] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1576.406] [INFO] [1795678737.410090515] [gateway]: {"t":1795678737.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.36,"y":0.41,"z":-2.58}
+[1576.439] [INFO] [1795678737.443345272] [gateway]: {"t":1795678737.443,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.37,"y":0.41,"z":-2.58}
+[1576.473] [INFO] [1795678737.477467992] [gateway]: {"t":1795678737.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.37,"y":0.41,"z":-2.58}
+[1576.507] [INFO] [1795678737.510426922] [gateway]: {"t":1795678737.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.38,"y":0.42,"z":-2.58}
+[1576.540] [INFO] [1795678737.544080841] [gateway]: {"t":1795678737.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.38,"y":0.42,"z":-2.58}
+[1576.572] [INFO] [1795678737.576748508] [gateway]: {"t":1795678737.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.39,"y":0.42,"z":-2.58}
+[1576.606] [INFO] [1795678737.610204808] [gateway]: {"t":1795678737.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.39,"y":0.42,"z":-2.58}
+[1576.640] [INFO] [1795678737.644034062] [gateway]: {"t":1795678737.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.40,"y":0.42,"z":-2.58}
+[1576.672] [INFO] [1795678737.676770707] [gateway]: {"t":1795678737.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.40,"y":0.43,"z":-2.58}
+[1576.706] [INFO] [1795678737.710371788] [gateway]: {"t":1795678737.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.40,"y":0.43,"z":-2.58}
+[1576.739] [INFO] [1795678737.743676699] [gateway]: {"t":1795678737.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.40,"y":0.43,"z":-2.58}
+[1576.773] [INFO] [1795678737.776957535] [gateway]: {"t":1795678737.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.806] [INFO] [1795678737.810640368] [gateway]: {"t":1795678737.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.839] [INFO] [1795678737.843198422] [gateway]: {"t":1795678737.843,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.872] [INFO] [1795678737.876547403] [gateway]: {"t":1795678737.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.906] [INFO] [1795678737.910015747] [gateway]: {"t":1795678737.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.940] [INFO] [1795678737.943945100] [gateway]: {"t":1795678737.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1576.973] [INFO] [1795678737.977191770] [gateway]: {"t":1795678737.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.006] [INFO] [1795678738.010425282] [gateway]: {"t":1795678738.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.039] [INFO] [1795678738.043821969] [gateway]: {"t":1795678738.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.072] [INFO] [1795678738.076834071] [gateway]: {"t":1795678738.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.106] [INFO] [1795678738.110429618] [gateway]: {"t":1795678738.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.140] [INFO] [1795678738.144122966] [gateway]: {"t":1795678738.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.172] [INFO] [1795678738.176711351] [gateway]: {"t":1795678738.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.206] [INFO] [1795678738.210432450] [gateway]: {"t":1795678738.210,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.240] [INFO] [1795678738.243969027] [gateway]: {"t":1795678738.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.273] [INFO] [1795678738.277285565] [gateway]: {"t":1795678738.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.306] [INFO] [1795678738.310677178] [gateway]: {"t":1795678738.311,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.339] [INFO] [1795678738.343519760] [gateway]: {"t":1795678738.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.373] [INFO] [1795678738.377085972] [gateway]: {"t":1795678738.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.405] [INFO] [1795678738.409932887] [gateway]: {"t":1795678738.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.439] [INFO] [1795678738.442967371] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1577.439] [INFO] [1795678738.443790040] [gateway]: {"t":1795678738.444,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.473] [INFO] [1795678738.477434748] [gateway]: {"t":1795678738.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.505] [INFO] [1795678738.509916615] [gateway]: {"t":1795678738.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.539] [INFO] [1795678738.543853726] [gateway]: {"t":1795678738.544,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.572] [INFO] [1795678738.576520757] [gateway]: {"t":1795678738.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.606] [INFO] [1795678738.609954042] [gateway]: {"t":1795678738.610,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.640] [INFO] [1795678738.644129997] [gateway]: {"t":1795678738.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.673] [INFO] [1795678738.676960021] [gateway]: {"t":1795678738.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.706] [INFO] [1795678738.710137170] [gateway]: {"t":1795678738.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.739] [INFO] [1795678738.743904946] [gateway]: {"t":1795678738.744,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.772] [INFO] [1795678738.776936274] [gateway]: {"t":1795678738.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.806] [INFO] [1795678738.810639058] [gateway]: {"t":1795678738.811,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.840] [INFO] [1795678738.844194613] [gateway]: {"t":1795678738.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.873] [INFO] [1795678738.877015880] [gateway]: {"t":1795678738.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.906] [INFO] [1795678738.910062637] [gateway]: {"t":1795678738.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.939] [INFO] [1795678738.943641502] [gateway]: {"t":1795678738.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1577.973] [INFO] [1795678738.977008914] [gateway]: {"t":1795678738.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.006] [INFO] [1795678739.010519805] [gateway]: {"t":1795678739.011,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.039] [INFO] [1795678739.043642949] [gateway]: {"t":1795678739.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.072] [INFO] [1795678739.076602760] [gateway]: {"t":1795678739.077,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.106] [INFO] [1795678739.110206067] [gateway]: {"t":1795678739.110,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.139] [INFO] [1795678739.143872531] [gateway]: {"t":1795678739.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.173] [INFO] [1795678739.176966491] [gateway]: {"t":1795678739.177,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.206] [INFO] [1795678739.210681385] [gateway]: {"t":1795678739.211,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.240] [INFO] [1795678739.243867527] [gateway]: {"t":1795678739.244,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.273] [INFO] [1795678739.277256305] [gateway]: {"t":1795678739.277,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.307] [INFO] [1795678739.311268171] [gateway]: {"t":1795678739.311,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.340] [INFO] [1795678739.344210479] [gateway]: {"t":1795678739.344,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.372] [INFO] [1795678739.376768162] [gateway]: {"t":1795678739.377,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.406] [INFO] [1795678739.410162922] [gateway]: {"t":1795678739.410,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.439] [INFO] [1795678739.443366876] [gateway]: {"t":1795678739.443,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.472] [INFO] [1795678739.476746677] [gateway]: {"t":1795678739.477,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.488] [INFO] [1795678739.492648784] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1578.506] [INFO] [1795678739.510161724] [gateway]: {"t":1795678739.510,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.539] [INFO] [1795678739.543476795] [gateway]: {"t":1795678739.543,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.572] [INFO] [1795678739.576599689] [gateway]: {"t":1795678739.577,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.607] [INFO] [1795678739.610619480] [gateway]: {"t":1795678739.611,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.640] [INFO] [1795678739.643902592] [gateway]: {"t":1795678739.644,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.673] [INFO] [1795678739.676939616] [gateway]: {"t":1795678739.677,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.706] [INFO] [1795678739.710106280] [gateway]: {"t":1795678739.710,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.739] [INFO] [1795678739.743144898] [gateway]: {"t":1795678739.743,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.773] [INFO] [1795678739.777197039] [gateway]: {"t":1795678739.777,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.806] [INFO] [1795678739.810323360] [gateway]: {"t":1795678739.810,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.840] [INFO] [1795678739.843966911] [gateway]: {"t":1795678739.844,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.873] [INFO] [1795678739.876920100] [gateway]: {"t":1795678739.877,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.906] [INFO] [1795678739.909989975] [gateway]: {"t":1795678739.910,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.940] [INFO] [1795678739.944159284] [gateway]: {"t":1795678739.944,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1578.973] [INFO] [1795678739.977124084] [gateway]: {"t":1795678739.977,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.006] [INFO] [1795678740.010123279] [gateway]: {"t":1795678740.010,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.039] [INFO] [1795678740.043581101] [gateway]: {"t":1795678740.044,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.072] [INFO] [1795678740.076432276] [gateway]: {"t":1795678740.076,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.106] [INFO] [1795678740.110837960] [gateway]: {"t":1795678740.111,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.140] [INFO] [1795678740.144074270] [gateway]: {"t":1795678740.144,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.41,"y":0.43,"z":-2.59}
+[1579.489] [INFO] [1795678740.493009929] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1580.189] [WARN] [1795678741.192890445] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1580.539] [INFO] [1795678741.543039289] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1581.588] [INFO] [1795678742.592756117] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1582.589] [INFO] [1795678743.592938519] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1583.638] [INFO] [1795678744.642493854] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1584.289] [WARN] [1795678745.293706516] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1584.289] [INFO] [1795678745.293766728] [gateway]: {"t":1795678745.294,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.49,"z":-2.60}
+[1584.323] [INFO] [1795678745.327007575] [gateway]: {"t":1795678745.327,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.60}
+[1584.356] [INFO] [1795678745.360291973] [gateway]: {"t":1795678745.360,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.61}
+[1584.390] [INFO] [1795678745.394070510] [gateway]: {"t":1795678745.394,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.61}
+[1584.423] [INFO] [1795678745.427393711] [gateway]: {"t":1795678745.427,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.456] [INFO] [1795678745.460733752] [gateway]: {"t":1795678745.461,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.490] [INFO] [1795678745.494791118] [gateway]: {"t":1795678745.495,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.523] [INFO] [1795678745.527041623] [gateway]: {"t":1795678745.527,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.556] [INFO] [1795678745.560729862] [gateway]: {"t":1795678745.561,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.590] [INFO] [1795678745.594388116] [gateway]: {"t":1795678745.594,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.623] [INFO] [1795678745.626942486] [gateway]: {"t":1795678745.627,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.638] [INFO] [1795678745.642535524] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1584.656] [INFO] [1795678745.660146755] [gateway]: {"t":1795678745.660,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.690] [INFO] [1795678745.693964675] [gateway]: {"t":1795678745.694,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.723] [INFO] [1795678745.726964755] [gateway]: {"t":1795678745.727,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.756] [INFO] [1795678745.760491984] [gateway]: {"t":1795678745.760,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.789] [INFO] [1795678745.793816577] [gateway]: {"t":1795678745.794,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.823] [INFO] [1795678745.827408317] [gateway]: {"t":1795678745.827,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.856] [INFO] [1795678745.860768185] [gateway]: {"t":1795678745.861,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.890] [INFO] [1795678745.894172917] [gateway]: {"t":1795678745.894,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.923] [INFO] [1795678745.927577757] [gateway]: {"t":1795678745.928,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.956] [INFO] [1795678745.960386853] [gateway]: {"t":1795678745.960,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1584.989] [INFO] [1795678745.993363379] [gateway]: {"t":1795678745.993,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.023] [INFO] [1795678746.027592719] [gateway]: {"t":1795678746.028,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.056] [INFO] [1795678746.060944558] [gateway]: {"t":1795678746.061,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.090] [INFO] [1795678746.094034084] [gateway]: {"t":1795678746.094,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.123] [INFO] [1795678746.127226823] [gateway]: {"t":1795678746.127,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.156] [INFO] [1795678746.160083250] [gateway]: {"t":1795678746.160,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.190] [INFO] [1795678746.193981606] [gateway]: {"t":1795678746.194,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.223] [INFO] [1795678746.227295003] [gateway]: {"t":1795678746.227,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.256] [INFO] [1795678746.260112213] [gateway]: {"t":1795678746.260,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.289] [INFO] [1795678746.293910768] [gateway]: {"t":1795678746.294,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.323] [INFO] [1795678746.327263148] [gateway]: {"t":1795678746.327,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.356] [INFO] [1795678746.360294712] [gateway]: {"t":1795678746.360,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.389] [INFO] [1795678746.393778496] [gateway]: {"t":1795678746.394,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.423] [INFO] [1795678746.427225312] [gateway]: {"t":1795678746.427,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.456] [INFO] [1795678746.460381728] [gateway]: {"t":1795678746.460,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.489] [INFO] [1795678746.493493408] [gateway]: {"t":1795678746.493,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.522] [INFO] [1795678746.526890513] [gateway]: {"t":1795678746.527,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.557] [INFO] [1795678746.560976037] [gateway]: {"t":1795678746.561,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.589] [INFO] [1795678746.593854947] [gateway]: {"t":1795678746.594,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.623] [INFO] [1795678746.627207126] [gateway]: {"t":1795678746.627,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.656] [INFO] [1795678746.660302098] [gateway]: {"t":1795678746.660,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.689] [INFO] [1795678746.692634110] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1585.690] [INFO] [1795678746.693650330] [gateway]: {"t":1795678746.694,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1585.724] [INFO] [1795678746.727265689] [gateway]: {"t":1795678746.727,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1586.075] [INFO] [1795678747.079303246] [gateway]: {"t":1795678747.079,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.34,"y":0.48,"z":-2.62}
+[1586.738] [INFO] [1795678747.742436670] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1587.089] [WARN] [1795678748.093245722] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1587.738] [INFO] [1795678748.742745395] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1588.788] [INFO] [1795678749.792439304] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1589.788] [INFO] [1795678750.792511611] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1590.838] [INFO] [1795678751.842645873] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1591.467] [WARN] [1795678752.471102571] [gateway]: {"t":1795678752.471,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.63}
+[1591.499] [WARN] [1795678752.503699598] [gateway]: {"t":1795678752.504,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.64}
+[1591.532] [WARN] [1795678752.536353853] [gateway]: {"t":1795678752.536,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.65}
+[1591.566] [WARN] [1795678752.570309308] [gateway]: {"t":1795678752.570,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.65}
+[1591.600] [WARN] [1795678752.603314706] [gateway]: {"t":1795678752.603,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.65}
+[1591.632] [WARN] [1795678752.636729713] [gateway]: {"t":1795678752.637,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.65}
+[1591.666] [WARN] [1795678752.669940335] [gateway]: {"t":1795678752.670,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.65}
+[1591.699] [WARN] [1795678752.703267542] [gateway]: {"t":1795678752.703,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.732] [WARN] [1795678752.736310980] [gateway]: {"t":1795678752.736,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.766] [WARN] [1795678752.770046136] [gateway]: {"t":1795678752.770,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.799] [WARN] [1795678752.803364276] [gateway]: {"t":1795678752.803,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.832] [WARN] [1795678752.836544979] [gateway]: {"t":1795678752.837,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.865] [WARN] [1795678752.869720995] [gateway]: {"t":1795678752.870,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.888] [INFO] [1795678752.892660653] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1591.898] [WARN] [1795678752.902613422] [gateway]: {"t":1795678752.903,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.932] [WARN] [1795678752.936561594] [gateway]: {"t":1795678752.937,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.966] [WARN] [1795678752.970663813] [gateway]: {"t":1795678752.971,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1591.998] [WARN] [1795678753.002822736] [gateway]: {"t":1795678753.003,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.032] [WARN] [1795678753.036067504] [gateway]: {"t":1795678753.036,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.065] [WARN] [1795678753.069341978] [gateway]: {"t":1795678753.069,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.099] [WARN] [1795678753.103158911] [gateway]: {"t":1795678753.103,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.132] [WARN] [1795678753.136555685] [gateway]: {"t":1795678753.137,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.165] [WARN] [1795678753.169748444] [gateway]: {"t":1795678753.170,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.199] [WARN] [1795678753.203676454] [gateway]: {"t":1795678753.204,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.232] [WARN] [1795678753.236121445] [gateway]: {"t":1795678753.236,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.266] [WARN] [1795678753.270335607] [gateway]: {"t":1795678753.270,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.299] [WARN] [1795678753.303133003] [gateway]: {"t":1795678753.303,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.332] [WARN] [1795678753.336703588] [gateway]: {"t":1795678753.337,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.365] [WARN] [1795678753.369699814] [gateway]: {"t":1795678753.370,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.399] [WARN] [1795678753.403197043] [gateway]: {"t":1795678753.403,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.432] [WARN] [1795678753.436449626] [gateway]: {"t":1795678753.436,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.466] [WARN] [1795678753.470611190] [gateway]: {"t":1795678753.471,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.29,"y":0.50,"z":-2.66}
+[1592.938] [INFO] [1795678753.942492108] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1593.938] [INFO] [1795678754.942581293] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1594.938] [INFO] [1795678755.942616505] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1595.988] [INFO] [1795678756.992407650] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1596.586] [WARN] [1795678757.590239902] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1596.586] [INFO] [1795678757.590305564] [gateway]: {"t":1795678757.590,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1596.684] [INFO] [1795678757.688745244] [gateway]: {"t":1795678757.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1596.784] [INFO] [1795678757.788579861] [gateway]: {"t":1795678757.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1596.885] [INFO] [1795678757.889063627] [gateway]: {"t":1795678757.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1596.985] [INFO] [1795678757.989229631] [gateway]: {"t":1795678757.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1596.988] [INFO] [1795678757.992447992] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1597.084] [INFO] [1795678758.088543062] [gateway]: {"t":1795678758.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.090] [WARN] [1795678758.093967018] [gateway]: {"t":1795678758.094,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1597.184] [INFO] [1795678758.188428149] [gateway]: {"t":1795678758.188,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.284] [INFO] [1795678758.288552161] [gateway]: {"t":1795678758.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.384] [INFO] [1795678758.388302467] [gateway]: {"t":1795678758.388,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.484] [INFO] [1795678758.488510755] [gateway]: {"t":1795678758.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.584] [INFO] [1795678758.588762635] [gateway]: {"t":1795678758.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.684] [INFO] [1795678758.688657500] [gateway]: {"t":1795678758.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.785] [INFO] [1795678758.789044592] [gateway]: {"t":1795678758.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.884] [INFO] [1795678758.888559750] [gateway]: {"t":1795678758.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.985] [INFO] [1795678758.988706004] [gateway]: {"t":1795678758.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1597.988] [INFO] [1795678758.992541795] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1598.084] [INFO] [1795678759.088743408] [gateway]: {"t":1795678759.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.184] [INFO] [1795678759.188693092] [gateway]: {"t":1795678759.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.285] [INFO] [1795678759.289099065] [gateway]: {"t":1795678759.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.384] [INFO] [1795678759.388527337] [gateway]: {"t":1795678759.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.484] [INFO] [1795678759.488630947] [gateway]: {"t":1795678759.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.585] [INFO] [1795678759.588853538] [gateway]: {"t":1795678759.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.685] [INFO] [1795678759.688990781] [gateway]: {"t":1795678759.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.785] [INFO] [1795678759.789027287] [gateway]: {"t":1795678759.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.884] [INFO] [1795678759.888577545] [gateway]: {"t":1795678759.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1598.985] [INFO] [1795678759.988872101] [gateway]: {"t":1795678759.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.038] [INFO] [1795678760.042270483] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1599.084] [INFO] [1795678760.088487616] [gateway]: {"t":1795678760.088,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.185] [INFO] [1795678760.189069482] [gateway]: {"t":1795678760.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.284] [INFO] [1795678760.288631939] [gateway]: {"t":1795678760.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.343] [WARN] [1795678760.347298375] [gateway]: {"t":1795678760.347,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1599.385] [INFO] [1795678760.388985732] [gateway]: {"t":1795678760.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.484] [INFO] [1795678760.488585870] [gateway]: {"t":1795678760.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.584] [INFO] [1795678760.588547111] [gateway]: {"t":1795678760.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.684] [INFO] [1795678760.688714065] [gateway]: {"t":1795678760.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.784] [INFO] [1795678760.788818162] [gateway]: {"t":1795678760.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.884] [INFO] [1795678760.888405506] [gateway]: {"t":1795678760.888,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1599.984] [INFO] [1795678760.988568262] [gateway]: {"t":1795678760.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.038] [INFO] [1795678761.042318528] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1600.085] [INFO] [1795678761.089106180] [gateway]: {"t":1795678761.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.184] [INFO] [1795678761.188760145] [gateway]: {"t":1795678761.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.284] [INFO] [1795678761.288715159] [gateway]: {"t":1795678761.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.385] [INFO] [1795678761.389070200] [gateway]: {"t":1795678761.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.485] [INFO] [1795678761.489098691] [gateway]: {"t":1795678761.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.585] [INFO] [1795678761.589098580] [gateway]: {"t":1795678761.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.684] [INFO] [1795678761.688412732] [gateway]: {"t":1795678761.688,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.785] [INFO] [1795678761.788956263] [gateway]: {"t":1795678761.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.884] [INFO] [1795678761.888501384] [gateway]: {"t":1795678761.888,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1600.985] [INFO] [1795678761.989033053] [gateway]: {"t":1795678761.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.038] [INFO] [1795678762.042551246] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1601.084] [INFO] [1795678762.088672104] [gateway]: {"t":1795678762.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.185] [INFO] [1795678762.189079066] [gateway]: {"t":1795678762.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.284] [INFO] [1795678762.288527774] [gateway]: {"t":1795678762.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.385] [INFO] [1795678762.389099473] [gateway]: {"t":1795678762.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.484] [INFO] [1795678762.488922899] [gateway]: {"t":1795678762.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.585] [INFO] [1795678762.588915810] [gateway]: {"t":1795678762.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.596] [WARN] [1795678762.600299853] [gateway]: {"t":1795678762.600,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1601.684] [INFO] [1795678762.688628209] [gateway]: {"t":1795678762.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.785] [INFO] [1795678762.789094773] [gateway]: {"t":1795678762.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.884] [INFO] [1795678762.888597751] [gateway]: {"t":1795678762.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1601.984] [INFO] [1795678762.988623123] [gateway]: {"t":1795678762.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.085] [INFO] [1795678763.088937457] [gateway]: {"t":1795678763.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.088] [INFO] [1795678763.092266107] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1602.185] [INFO] [1795678763.188937989] [gateway]: {"t":1795678763.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.285] [INFO] [1795678763.289158890] [gateway]: {"t":1795678763.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.384] [INFO] [1795678763.388437427] [gateway]: {"t":1795678763.388,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.484] [INFO] [1795678763.488737707] [gateway]: {"t":1795678763.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.584] [INFO] [1795678763.588709174] [gateway]: {"t":1795678763.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.685] [INFO] [1795678763.688930086] [gateway]: {"t":1795678763.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.785] [INFO] [1795678763.789325813] [gateway]: {"t":1795678763.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.885] [INFO] [1795678763.889024672] [gateway]: {"t":1795678763.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1602.984] [INFO] [1795678763.988488013] [gateway]: {"t":1795678763.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.085] [INFO] [1795678764.088976487] [gateway]: {"t":1795678764.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.088] [INFO] [1795678764.092329062] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1603.184] [INFO] [1795678764.188583571] [gateway]: {"t":1795678764.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.285] [INFO] [1795678764.288911217] [gateway]: {"t":1795678764.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.384] [INFO] [1795678764.388672960] [gateway]: {"t":1795678764.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.485] [INFO] [1795678764.489005936] [gateway]: {"t":1795678764.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.584] [INFO] [1795678764.588788216] [gateway]: {"t":1795678764.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.684] [INFO] [1795678764.688659252] [gateway]: {"t":1795678764.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.785] [INFO] [1795678764.788973684] [gateway]: {"t":1795678764.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.848] [WARN] [1795678764.852569868] [gateway]: {"t":1795678764.853,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1603.885] [INFO] [1795678764.888906425] [gateway]: {"t":1795678764.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1603.985] [INFO] [1795678764.989146618] [gateway]: {"t":1795678764.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.084] [INFO] [1795678765.088480497] [gateway]: {"t":1795678765.088,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.138] [INFO] [1795678765.142170327] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1604.184] [INFO] [1795678765.188749129] [gateway]: {"t":1795678765.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.284] [INFO] [1795678765.288409378] [gateway]: {"t":1795678765.288,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.384] [INFO] [1795678765.388577112] [gateway]: {"t":1795678765.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.484] [INFO] [1795678765.488873075] [gateway]: {"t":1795678765.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.584] [INFO] [1795678765.588658416] [gateway]: {"t":1795678765.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.684] [INFO] [1795678765.688374088] [gateway]: {"t":1795678765.688,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.784] [INFO] [1795678765.788379771] [gateway]: {"t":1795678765.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.884] [INFO] [1795678765.888373621] [gateway]: {"t":1795678765.888,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1604.984] [INFO] [1795678765.988485982] [gateway]: {"t":1795678765.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.085] [INFO] [1795678766.089186412] [gateway]: {"t":1795678766.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.138] [INFO] [1795678766.142223484] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1605.184] [INFO] [1795678766.188624302] [gateway]: {"t":1795678766.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.284] [INFO] [1795678766.288552555] [gateway]: {"t":1795678766.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.384] [INFO] [1795678766.388637371] [gateway]: {"t":1795678766.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.485] [INFO] [1795678766.489045358] [gateway]: {"t":1795678766.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.584] [INFO] [1795678766.588684914] [gateway]: {"t":1795678766.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.684] [INFO] [1795678766.688763507] [gateway]: {"t":1795678766.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.784] [INFO] [1795678766.788574673] [gateway]: {"t":1795678766.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.884] [INFO] [1795678766.888569530] [gateway]: {"t":1795678766.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1605.984] [INFO] [1795678766.988495209] [gateway]: {"t":1795678766.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.084] [INFO] [1795678767.088561643] [gateway]: {"t":1795678767.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.104] [WARN] [1795678767.108345405] [gateway]: {"t":1795678767.108,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1606.138] [INFO] [1795678767.142470518] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1606.184] [INFO] [1795678767.188639451] [gateway]: {"t":1795678767.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.285] [INFO] [1795678767.289244049] [gateway]: {"t":1795678767.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.385] [INFO] [1795678767.388670334] [gateway]: {"t":1795678767.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.484] [INFO] [1795678767.488571001] [gateway]: {"t":1795678767.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.584] [INFO] [1795678767.588752441] [gateway]: {"t":1795678767.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.684] [INFO] [1795678767.688523066] [gateway]: {"t":1795678767.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.784] [INFO] [1795678767.788624615] [gateway]: {"t":1795678767.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.884] [INFO] [1795678767.888773879] [gateway]: {"t":1795678767.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1606.984] [INFO] [1795678767.988711495] [gateway]: {"t":1795678767.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.084] [INFO] [1795678768.088631653] [gateway]: {"t":1795678768.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.185] [INFO] [1795678768.188809823] [gateway]: {"t":1795678768.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.188] [INFO] [1795678768.192446519] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1607.284] [INFO] [1795678768.288768245] [gateway]: {"t":1795678768.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.385] [INFO] [1795678768.389053254] [gateway]: {"t":1795678768.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.484] [INFO] [1795678768.488819285] [gateway]: {"t":1795678768.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.585] [INFO] [1795678768.589033362] [gateway]: {"t":1795678768.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.684] [INFO] [1795678768.688311695] [gateway]: {"t":1795678768.688,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.784] [INFO] [1795678768.788421929] [gateway]: {"t":1795678768.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.884] [INFO] [1795678768.888724743] [gateway]: {"t":1795678768.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1607.984] [INFO] [1795678768.988659197] [gateway]: {"t":1795678768.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.085] [INFO] [1795678769.088552500] [gateway]: {"t":1795678769.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.185] [INFO] [1795678769.189014614] [gateway]: {"t":1795678769.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.238] [INFO] [1795678769.242532186] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1608.284] [INFO] [1795678769.288578615] [gateway]: {"t":1795678769.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.358] [WARN] [1795678769.362535797] [gateway]: {"t":1795678769.363,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1608.384] [INFO] [1795678769.388357807] [gateway]: {"t":1795678769.388,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.485] [INFO] [1795678769.488952339] [gateway]: {"t":1795678769.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.584] [INFO] [1795678769.588865110] [gateway]: {"t":1795678769.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.684] [INFO] [1795678769.688761280] [gateway]: {"t":1795678769.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.785] [INFO] [1795678769.788946609] [gateway]: {"t":1795678769.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.884] [INFO] [1795678769.888773470] [gateway]: {"t":1795678769.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1608.984] [INFO] [1795678769.988755499] [gateway]: {"t":1795678769.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.084] [INFO] [1795678770.088529575] [gateway]: {"t":1795678770.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.184] [INFO] [1795678770.188547448] [gateway]: {"t":1795678770.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.285] [INFO] [1795678770.288931654] [gateway]: {"t":1795678770.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.288] [INFO] [1795678770.292131576] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1609.384] [INFO] [1795678770.388515255] [gateway]: {"t":1795678770.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.484] [INFO] [1795678770.488423774] [gateway]: {"t":1795678770.488,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.584] [INFO] [1795678770.588586626] [gateway]: {"t":1795678770.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.684] [INFO] [1795678770.688570765] [gateway]: {"t":1795678770.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.785] [INFO] [1795678770.789141197] [gateway]: {"t":1795678770.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.884] [INFO] [1795678770.888904675] [gateway]: {"t":1795678770.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1609.985] [INFO] [1795678770.988690414] [gateway]: {"t":1795678770.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.084] [INFO] [1795678771.088685039] [gateway]: {"t":1795678771.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.184] [INFO] [1795678771.188511159] [gateway]: {"t":1795678771.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.285] [INFO] [1795678771.288907161] [gateway]: {"t":1795678771.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.288] [INFO] [1795678771.292431550] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1610.384] [INFO] [1795678771.388621202] [gateway]: {"t":1795678771.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.485] [INFO] [1795678771.489008548] [gateway]: {"t":1795678771.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.584] [INFO] [1795678771.588654642] [gateway]: {"t":1795678771.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.614] [WARN] [1795678771.618451048] [gateway]: {"t":1795678771.618,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1610.684] [INFO] [1795678771.688614031] [gateway]: {"t":1795678771.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.785] [INFO] [1795678771.789112690] [gateway]: {"t":1795678771.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.885] [INFO] [1795678771.888947360] [gateway]: {"t":1795678771.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1610.984] [INFO] [1795678771.988754333] [gateway]: {"t":1795678771.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.084] [INFO] [1795678772.088630526] [gateway]: {"t":1795678772.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.184] [INFO] [1795678772.188694688] [gateway]: {"t":1795678772.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.284] [INFO] [1795678772.288558924] [gateway]: {"t":1795678772.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.288] [INFO] [1795678772.292621328] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1611.384] [INFO] [1795678772.388704947] [gateway]: {"t":1795678772.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.485] [INFO] [1795678772.488795986] [gateway]: {"t":1795678772.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.585] [INFO] [1795678772.589099561] [gateway]: {"t":1795678772.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.684] [INFO] [1795678772.688654190] [gateway]: {"t":1795678772.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.785] [INFO] [1795678772.788910042] [gateway]: {"t":1795678772.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.884] [INFO] [1795678772.888553039] [gateway]: {"t":1795678772.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1611.985] [INFO] [1795678772.988822770] [gateway]: {"t":1795678772.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.084] [INFO] [1795678773.088686550] [gateway]: {"t":1795678773.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.185] [INFO] [1795678773.188737178] [gateway]: {"t":1795678773.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.284] [INFO] [1795678773.288816981] [gateway]: {"t":1795678773.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.338] [INFO] [1795678773.342196368] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1612.385] [INFO] [1795678773.388576109] [gateway]: {"t":1795678773.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.484] [INFO] [1795678773.488746982] [gateway]: {"t":1795678773.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.585] [INFO] [1795678773.589011139] [gateway]: {"t":1795678773.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.685] [INFO] [1795678773.688749255] [gateway]: {"t":1795678773.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.784] [INFO] [1795678773.788546920] [gateway]: {"t":1795678773.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.865] [WARN] [1795678773.869289758] [gateway]: {"t":1795678773.869,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1612.884] [INFO] [1795678773.888534303] [gateway]: {"t":1795678773.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1612.984] [INFO] [1795678773.988601092] [gateway]: {"t":1795678773.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.085] [INFO] [1795678774.088890289] [gateway]: {"t":1795678774.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.185] [INFO] [1795678774.188648939] [gateway]: {"t":1795678774.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.284] [INFO] [1795678774.288568287] [gateway]: {"t":1795678774.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.384] [INFO] [1795678774.388638848] [gateway]: {"t":1795678774.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.388] [INFO] [1795678774.392406923] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1613.485] [INFO] [1795678774.488960237] [gateway]: {"t":1795678774.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.584] [INFO] [1795678774.588493697] [gateway]: {"t":1795678774.588,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.684] [INFO] [1795678774.688657121] [gateway]: {"t":1795678774.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.784] [INFO] [1795678774.788501320] [gateway]: {"t":1795678774.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.884] [INFO] [1795678774.888512250] [gateway]: {"t":1795678774.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1613.985] [INFO] [1795678774.988901460] [gateway]: {"t":1795678774.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.085] [INFO] [1795678775.088957192] [gateway]: {"t":1795678775.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.184] [INFO] [1795678775.188507237] [gateway]: {"t":1795678775.188,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.285] [INFO] [1795678775.288917487] [gateway]: {"t":1795678775.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.385] [INFO] [1795678775.388953168] [gateway]: {"t":1795678775.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.388] [INFO] [1795678775.392445820] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1614.484] [INFO] [1795678775.488372991] [gateway]: {"t":1795678775.488,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.585] [INFO] [1795678775.588641205] [gateway]: {"t":1795678775.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.685] [INFO] [1795678775.688920050] [gateway]: {"t":1795678775.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.784] [INFO] [1795678775.788543762] [gateway]: {"t":1795678775.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.885] [INFO] [1795678775.888694177] [gateway]: {"t":1795678775.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1614.984] [INFO] [1795678775.988645792] [gateway]: {"t":1795678775.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.084] [INFO] [1795678776.088464060] [gateway]: {"t":1795678776.088,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.120] [WARN] [1795678776.124388984] [gateway]: {"t":1795678776.124,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1615.184] [INFO] [1795678776.188649814] [gateway]: {"t":1795678776.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.285] [INFO] [1795678776.288981272] [gateway]: {"t":1795678776.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.384] [INFO] [1795678776.388552181] [gateway]: {"t":1795678776.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.438] [INFO] [1795678776.442041537] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1615.484] [INFO] [1795678776.488552832] [gateway]: {"t":1795678776.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.585] [INFO] [1795678776.589056352] [gateway]: {"t":1795678776.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.684] [INFO] [1795678776.688603267] [gateway]: {"t":1795678776.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.784] [INFO] [1795678776.788472783] [gateway]: {"t":1795678776.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.885] [INFO] [1795678776.888909687] [gateway]: {"t":1795678776.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1615.985] [INFO] [1795678776.988717408] [gateway]: {"t":1795678776.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.085] [INFO] [1795678777.088910420] [gateway]: {"t":1795678777.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.185] [INFO] [1795678777.189024162] [gateway]: {"t":1795678777.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.284] [INFO] [1795678777.288466219] [gateway]: {"t":1795678777.288,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.384] [INFO] [1795678777.388585327] [gateway]: {"t":1795678777.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.438] [INFO] [1795678777.442068445] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1616.484] [INFO] [1795678777.488685499] [gateway]: {"t":1795678777.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.584] [INFO] [1795678777.588582431] [gateway]: {"t":1795678777.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.685] [INFO] [1795678777.688884558] [gateway]: {"t":1795678777.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.785] [INFO] [1795678777.788929136] [gateway]: {"t":1795678777.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.884] [INFO] [1795678777.888430931] [gateway]: {"t":1795678777.888,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1616.984] [INFO] [1795678777.988867871] [gateway]: {"t":1795678777.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.085] [INFO] [1795678778.088691058] [gateway]: {"t":1795678778.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.184] [INFO] [1795678778.188762960] [gateway]: {"t":1795678778.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.284] [INFO] [1795678778.288533170] [gateway]: {"t":1795678778.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.373] [WARN] [1795678778.377376343] [gateway]: {"t":1795678778.377,"event":"reject","mode":"live","rule":"R2","reason":"outside horizontal fence","x":99.00,"y":99.00,"z":-2.62}
+[1617.384] [INFO] [1795678778.388647914] [gateway]: {"t":1795678778.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.438] [INFO] [1795678778.442168103] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1617.484] [INFO] [1795678778.488337243] [gateway]: {"t":1795678778.488,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.585] [INFO] [1795678778.588978929] [gateway]: {"t":1795678778.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.685] [INFO] [1795678778.688866709] [gateway]: {"t":1795678778.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.784] [INFO] [1795678778.788297337] [gateway]: {"t":1795678778.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.884] [INFO] [1795678778.888700217] [gateway]: {"t":1795678778.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1617.984] [INFO] [1795678778.988499051] [gateway]: {"t":1795678778.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.084] [INFO] [1795678779.088487803] [gateway]: {"t":1795678779.088,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.185] [INFO] [1795678779.189006394] [gateway]: {"t":1795678779.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.285] [INFO] [1795678779.288978396] [gateway]: {"t":1795678779.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.384] [INFO] [1795678779.388691004] [gateway]: {"t":1795678779.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.485] [INFO] [1795678779.488982371] [gateway]: {"t":1795678779.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.488] [INFO] [1795678779.492322871] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1618.585] [INFO] [1795678779.588857672] [gateway]: {"t":1795678779.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.685] [INFO] [1795678779.688980726] [gateway]: {"t":1795678779.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.784] [INFO] [1795678779.788454799] [gateway]: {"t":1795678779.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.884] [INFO] [1795678779.888639139] [gateway]: {"t":1795678779.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1618.984] [INFO] [1795678779.988719150] [gateway]: {"t":1795678779.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.085] [INFO] [1795678780.088819075] [gateway]: {"t":1795678780.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.184] [INFO] [1795678780.188640401] [gateway]: {"t":1795678780.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.285] [INFO] [1795678780.289159606] [gateway]: {"t":1795678780.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.384] [INFO] [1795678780.388663089] [gateway]: {"t":1795678780.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.484] [INFO] [1795678780.488572168] [gateway]: {"t":1795678780.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.539] [INFO] [1795678780.543031547] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1619.585] [INFO] [1795678780.588983907] [gateway]: {"t":1795678780.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.626] [WARN] [1795678780.630105562] [gateway]: {"t":1795678780.630,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1619.684] [INFO] [1795678780.688630381] [gateway]: {"t":1795678780.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.785] [INFO] [1795678780.788955411] [gateway]: {"t":1795678780.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.881] [WARN] [1795678780.885694007] [gateway]: {"t":1795678780.886,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1619.884] [INFO] [1795678780.888592523] [gateway]: {"t":1795678780.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1619.984] [INFO] [1795678780.988664005] [gateway]: {"t":1795678780.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.084] [INFO] [1795678781.088755698] [gateway]: {"t":1795678781.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.137] [WARN] [1795678781.141841650] [gateway]: {"t":1795678781.142,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1620.184] [INFO] [1795678781.188693800] [gateway]: {"t":1795678781.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.284] [INFO] [1795678781.288448742] [gateway]: {"t":1795678781.288,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.384] [INFO] [1795678781.388797433] [gateway]: {"t":1795678781.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.394] [WARN] [1795678781.398110638] [gateway]: {"t":1795678781.398,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1620.484] [INFO] [1795678781.488672756] [gateway]: {"t":1795678781.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.584] [INFO] [1795678781.588615002] [gateway]: {"t":1795678781.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.588] [INFO] [1795678781.592056637] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1620.650] [WARN] [1795678781.654457180] [gateway]: {"t":1795678781.654,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1620.684] [INFO] [1795678781.688671170] [gateway]: {"t":1795678781.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.784] [INFO] [1795678781.788636807] [gateway]: {"t":1795678781.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.884] [INFO] [1795678781.888545923] [gateway]: {"t":1795678781.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1620.906] [WARN] [1795678781.910490598] [gateway]: {"t":1795678781.910,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1620.984] [INFO] [1795678781.988650372] [gateway]: {"t":1795678781.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.084] [INFO] [1795678782.088741558] [gateway]: {"t":1795678782.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.162] [WARN] [1795678782.166091077] [gateway]: {"t":1795678782.166,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1621.185] [INFO] [1795678782.189150389] [gateway]: {"t":1795678782.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.284] [INFO] [1795678782.288682825] [gateway]: {"t":1795678782.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.385] [INFO] [1795678782.388915547] [gateway]: {"t":1795678782.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.418] [WARN] [1795678782.422367421] [gateway]: {"t":1795678782.422,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1621.484] [INFO] [1795678782.488502234] [gateway]: {"t":1795678782.488,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.585] [INFO] [1795678782.588963492] [gateway]: {"t":1795678782.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.588] [INFO] [1795678782.592412827] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1621.674] [WARN] [1795678782.678386246] [gateway]: {"t":1795678782.678,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1621.684] [INFO] [1795678782.688593510] [gateway]: {"t":1795678782.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.784] [INFO] [1795678782.788468092] [gateway]: {"t":1795678782.788,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.884] [INFO] [1795678782.888517184] [gateway]: {"t":1795678782.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1621.930] [WARN] [1795678782.934442998] [gateway]: {"t":1795678782.934,"event":"reject","mode":"live","rule":"R4","reason":"stale stamp","x":0.31,"y":0.50,"z":-2.62}
+[1621.984] [INFO] [1795678782.988502292] [gateway]: {"t":1795678782.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.084] [INFO] [1795678783.088713249] [gateway]: {"t":1795678783.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.184] [INFO] [1795678783.188687974] [gateway]: {"t":1795678783.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.186] [WARN] [1795678783.190367257] [gateway]: {"t":1795678783.190,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1622.284] [INFO] [1795678783.288660024] [gateway]: {"t":1795678783.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.385] [INFO] [1795678783.389107452] [gateway]: {"t":1795678783.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.442] [WARN] [1795678783.446527736] [gateway]: {"t":1795678783.447,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1622.485] [INFO] [1795678783.489395412] [gateway]: {"t":1795678783.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.585] [INFO] [1795678783.588941998] [gateway]: {"t":1795678783.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.638] [INFO] [1795678783.641993502] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1622.685] [INFO] [1795678783.689362686] [gateway]: {"t":1795678783.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.698] [WARN] [1795678783.702180729] [gateway]: {"t":1795678783.702,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1622.784] [INFO] [1795678783.788815537] [gateway]: {"t":1795678783.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.885] [INFO] [1795678783.888939671] [gateway]: {"t":1795678783.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1622.954] [WARN] [1795678783.958232416] [gateway]: {"t":1795678783.958,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1622.985] [INFO] [1795678783.989273006] [gateway]: {"t":1795678783.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.085] [INFO] [1795678784.089393707] [gateway]: {"t":1795678784.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.185] [INFO] [1795678784.189216138] [gateway]: {"t":1795678784.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.210] [WARN] [1795678784.214624669] [gateway]: {"t":1795678784.215,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1623.285] [INFO] [1795678784.289461107] [gateway]: {"t":1795678784.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.385] [INFO] [1795678784.388917009] [gateway]: {"t":1795678784.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.467] [WARN] [1795678784.470988936] [gateway]: {"t":1795678784.471,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1623.484] [INFO] [1795678784.488809725] [gateway]: {"t":1795678784.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.585] [INFO] [1795678784.589009425] [gateway]: {"t":1795678784.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.638] [INFO] [1795678784.642085558] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1623.685] [INFO] [1795678784.688925646] [gateway]: {"t":1795678784.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.723] [WARN] [1795678784.727084371] [gateway]: {"t":1795678784.727,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1623.785] [INFO] [1795678784.789013176] [gateway]: {"t":1795678784.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.885] [INFO] [1795678784.889237943] [gateway]: {"t":1795678784.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1623.979] [WARN] [1795678784.983510880] [gateway]: {"t":1795678784.984,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1623.984] [INFO] [1795678784.988511965] [gateway]: {"t":1795678784.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.084] [INFO] [1795678785.088823897] [gateway]: {"t":1795678785.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.185] [INFO] [1795678785.189248050] [gateway]: {"t":1795678785.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.235] [WARN] [1795678785.239381996] [gateway]: {"t":1795678785.239,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1624.285] [INFO] [1795678785.289556726] [gateway]: {"t":1795678785.290,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.385] [INFO] [1795678785.388979621] [gateway]: {"t":1795678785.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.484] [INFO] [1795678785.488855240] [gateway]: {"t":1795678785.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.491] [WARN] [1795678785.495340813] [gateway]: {"t":1795678785.495,"event":"reject","mode":"live","rule":"R3","reason":"speed too high","x":4.81,"y":0.50,"z":-2.62}
+[1624.585] [INFO] [1795678785.589081395] [gateway]: {"t":1795678785.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.685] [INFO] [1795678785.688941085] [gateway]: {"t":1795678785.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.50,"z":-2.62}
+[1624.688] [INFO] [1795678785.691953306] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1625.688] [INFO] [1795678786.692015722] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1625.688] [WARN] [1795678786.692108205] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1626.738] [INFO] [1795678787.741818586] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1627.185] [WARN] [1795678788.189020582] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1627.185] [INFO] [1795678788.189087497] [gateway]: {"t":1795678788.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.285] [INFO] [1795678788.289117848] [gateway]: {"t":1795678788.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.384] [INFO] [1795678788.388615277] [gateway]: {"t":1795678788.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.484] [INFO] [1795678788.488355556] [gateway]: {"t":1795678788.488,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.585] [INFO] [1795678788.588946564] [gateway]: {"t":1795678788.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.684] [INFO] [1795678788.688635117] [gateway]: {"t":1795678788.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.31,"y":0.48,"z":-2.63}
+[1627.738] [INFO] [1795678788.741952363] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1628.688] [WARN] [1795678789.691920643] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1628.738] [INFO] [1795678789.742041638] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1629.739] [INFO] [1795678790.742700735] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1630.485] [WARN] [1795678791.489066433] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1630.485] [INFO] [1795678791.489126485] [gateway]: {"t":1795678791.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1630.585] [INFO] [1795678791.588927911] [gateway]: {"t":1795678791.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1630.684] [INFO] [1795678791.688675797] [gateway]: {"t":1795678791.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1630.784] [INFO] [1795678791.788610372] [gateway]: {"t":1795678791.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1630.788] [INFO] [1795678791.791985092] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1630.884] [INFO] [1795678791.888486396] [gateway]: {"t":1795678791.888,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1630.984] [INFO] [1795678791.988711685] [gateway]: {"t":1795678791.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.33,"y":0.48,"z":-2.62}
+[1631.788] [INFO] [1795678792.792216586] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1631.988] [WARN] [1795678792.991964327] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1632.840] [INFO] [1795678793.842308992] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1633.485] [WARN] [1795678794.488695647] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1633.485] [INFO] [1795678794.488772480] [gateway]: {"t":1795678794.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1633.585] [INFO] [1795678794.589049452] [gateway]: {"t":1795678794.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1633.685] [INFO] [1795678794.689091564] [gateway]: {"t":1795678794.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1633.784] [INFO] [1795678794.788905095] [gateway]: {"t":1795678794.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1633.884] [INFO] [1795678794.888557896] [gateway]: {"t":1795678794.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1633.888] [INFO] [1795678794.891978543] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1633.985] [INFO] [1795678794.988825475] [gateway]: {"t":1795678794.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.28,"y":0.51,"z":-2.63}
+[1634.888] [INFO] [1795678795.891991070] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1634.988] [WARN] [1795678795.992144469] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1635.938] [INFO] [1795678796.941925654] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1636.485] [WARN] [1795678797.488993643] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1636.485] [INFO] [1795678797.489058063] [gateway]: {"t":1795678797.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1636.584] [INFO] [1795678797.588750028] [gateway]: {"t":1795678797.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1636.684] [INFO] [1795678797.688337268] [gateway]: {"t":1795678797.688,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1636.784] [INFO] [1795678797.788530468] [gateway]: {"t":1795678797.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1636.884] [INFO] [1795678797.888516892] [gateway]: {"t":1795678797.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1636.938] [INFO] [1795678797.941993287] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1636.984] [INFO] [1795678797.988699656] [gateway]: {"t":1795678797.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.24,"y":0.51,"z":-2.63}
+[1637.987] [INFO] [1795678798.991810476] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1637.987] [WARN] [1795678798.991885827] [gateway]: state MISSION -> HOLD: R5 upstream command timeout; mission disabled until re-enabled
+[1638.988] [INFO] [1795678799.992016539] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1640.038] [INFO] [1795678801.042019758] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1641.087] [INFO] [1795678802.091828572] [gateway]: {"event":"snapshot","mode":"live","state":"HOLD","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"R5 upstream command timeout; mission disabled until re-enabled"}
+[1641.484] [WARN] [1795678802.488545893] [gateway]: state HOLD -> MISSION: fresh valid target accepted under mission enable
+[1641.485] [INFO] [1795678802.488634088] [gateway]: {"t":1795678802.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1641.585] [INFO] [1795678802.589009167] [gateway]: {"t":1795678802.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1641.685] [INFO] [1795678802.688957870] [gateway]: {"t":1795678802.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1641.785] [INFO] [1795678802.789052515] [gateway]: {"t":1795678802.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1641.884] [INFO] [1795678802.888645083] [gateway]: {"t":1795678802.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1641.984] [INFO] [1795678802.988415322] [gateway]: {"t":1795678802.988,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.084] [INFO] [1795678803.088854513] [gateway]: {"t":1795678803.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.088] [INFO] [1795678803.092482061] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1642.185] [INFO] [1795678803.189231004] [gateway]: {"t":1795678803.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.285] [INFO] [1795678803.289077742] [gateway]: {"t":1795678803.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.385] [INFO] [1795678803.388930512] [gateway]: {"t":1795678803.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.485] [INFO] [1795678803.489025050] [gateway]: {"t":1795678803.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.585] [INFO] [1795678803.588802026] [gateway]: {"t":1795678803.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.685] [INFO] [1795678803.688732107] [gateway]: {"t":1795678803.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.785] [INFO] [1795678803.789109983] [gateway]: {"t":1795678803.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.885] [INFO] [1795678803.889044566] [gateway]: {"t":1795678803.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1642.984] [INFO] [1795678803.988753944] [gateway]: {"t":1795678803.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.085] [INFO] [1795678804.089246256] [gateway]: {"t":1795678804.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.138] [INFO] [1795678804.142216573] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1643.184] [INFO] [1795678804.188598994] [gateway]: {"t":1795678804.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.285] [INFO] [1795678804.288841513] [gateway]: {"t":1795678804.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.384] [INFO] [1795678804.388744615] [gateway]: {"t":1795678804.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.485] [INFO] [1795678804.488938475] [gateway]: {"t":1795678804.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.585] [INFO] [1795678804.589082099] [gateway]: {"t":1795678804.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.685] [INFO] [1795678804.689061716] [gateway]: {"t":1795678804.689,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.785] [INFO] [1795678804.788784093] [gateway]: {"t":1795678804.789,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.884] [INFO] [1795678804.888668112] [gateway]: {"t":1795678804.889,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1643.985] [INFO] [1795678804.989054619] [gateway]: {"t":1795678804.989,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.084] [INFO] [1795678805.088697856] [gateway]: {"t":1795678805.089,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.138] [INFO] [1795678805.142219316] [gateway]: {"event":"snapshot","mode":"live","state":"MISSION","nav":14,"armed":true,"mission":true,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"","reason":"fresh valid target accepted under mission enable"}
+[1644.185] [INFO] [1795678805.188863466] [gateway]: {"t":1795678805.189,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.285] [INFO] [1795678805.289090121] [gateway]: {"t":1795678805.289,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.384] [INFO] [1795678805.388663663] [gateway]: {"t":1795678805.389,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.485] [INFO] [1795678805.489010199] [gateway]: {"t":1795678805.489,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.584] [INFO] [1795678805.588794044] [gateway]: {"t":1795678805.589,"event":"accept","mode":"live","rule":"","reason":"target updated","x":0.23,"y":0.53,"z":-2.63}
+[1644.685] [WARN] [1795678805.688952990] [gateway]: state MISSION -> FAULT: R6 failsafe_flags missing or stale
+[1644.685] [WARN] [1795678805.689031787] [gateway]: {"t":1795678805.689,"event":"reject","mode":"live","rule":"HEALTH","reason":"R6 failsafe_flags missing or stale","x":0.23,"y":0.53,"z":-2.63}
+[1645.188] [INFO] [1795678806.192078030] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1646.188] [INFO] [1795678807.192089196] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1647.188] [INFO] [1795678808.192089362] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1648.238] [INFO] [1795678809.242068880] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1649.238] [INFO] [1795678810.242236563] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1650.287] [INFO] [1795678811.291914301] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1651.288] [INFO] [1795678812.291974702] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1652.288] [INFO] [1795678813.292085738] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1653.338] [INFO] [1795678814.342080873] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1654.388] [INFO] [1795678815.392038188] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1655.388] [INFO] [1795678816.392051796] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1656.437] [INFO] [1795678817.441739702] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":true,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"R6 position missing, invalid or stale","reason":"R6 failsafe_flags missing or stale"}
+[1657.438] [INFO] [1795678818.441893296] [gateway]: {"event":"snapshot","mode":"live","state":"FAULT","nav":14,"armed":false,"mission":false,"cmd_op":"NONE","fault":"FEEDBACK_OR_POSITION_INVALID","action":"DEFER_TO_PX4_FAILSAFE","health":"","reason":"R6 failsafe_flags missing or stale"}

@@ -1,0 +1,7 @@
+WARNING: topic [/fmu/out/vehicle_odometry] does not appear to be published yet
+average rate: 56.564
+	min: 0.012s max: 0.035s std dev: 0.00585s window: 58
+average rate: 59.214
+	min: 0.009s max: 0.035s std dev: 0.00541s window: 120
+average rate: 40.072
+	min: 0.009s max: 0.993s std dev: 0.08817s window: 122

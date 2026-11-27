@@ -1,0 +1,37 @@
+fault,env,run_id,ok,detect_ms,recover_ms,final_state,source_file,note
+F1_R5_cmd_timeout,SITL,sitl_n10_r01,true,1030.20,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r02,true,1030.08,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r03,true,1029.75,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r04,true,1028.67,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r05,true,1027.39,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r06,true,1026.65,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r07,true,1026.53,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r08,true,1025.44,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r09,true,1025.33,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F1_R5_cmd_timeout,SITL,sitl_n10_r10,true,1024.80,,HOLD,results/stage3_hil/sitl_n10_gateway.log,derived from raw log: t(MISSION->HOLD) - t(last accept)
+F3_R1_NaN,SITL,stage3_sitl_agg_n10,true,0.39,,MISSION(reject),results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=10: min=0.28 p50=0.39 p95=0.54 max=0.58 ms
+F3_R2_Fence,SITL,stage3_sitl_agg_n10,true,0.46,,MISSION(reject),results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=10: min=0.32 p50=0.46 p95=0.64 max=0.72 ms
+F3_R3_Jump,SITL,stage3_sitl_agg_n10,true,0.37,,MISSION(reject),results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=10: min=0.22 p50=0.37 p95=0.45 max=0.47 ms
+F2_R4_stale_stamp,SITL,stage3_sitl_agg_n10,true,0.42,,MISSION(reject),results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=10: min=0.26 p50=0.42 p95=0.88 max=1.08 ms
+F4_R6_agent_kill,SITL,stage3_sitl_agg_n3,true,599.55,,FAULT,results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=3: min=496.95 p50=599.55 p95=776.85 max=796.55 ms
+F6_R6_comm_blackout,SITL,stage3_sitl_agg_n3,true,599.10,,FAULT,results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=3: min=544.13 p50=599.1 p95=644.16 max=649.17 ms
+F7_R8_manual_takeover,SITL,stage3_sitl_agg_n3,true,16.62,,RELEASED,results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=3: min=16.44 p50=16.62 p95=22.74 max=23.42 ms
+F8_R7_low_battery,SITL,stage3_sitl_agg_n3,true,4394.54,,FAULT,results/stage3_hil/stage3_sitl_faults_summary.json,aggregated N=3: min=1197.94 p50=4394.54 p95=4621.02 max=4646.19 ms
+F6_R6_comm_blackout,SITL,2rounds_R2_F6,true,654.20,6320.00,IDLE(after reset),results/sitl_f1_f8_2rounds/results_remaining.json,N=1 round with full recovery to IDLE
+F4_R6_agent_kill,SITL,2rounds_R2_F4,true,629.90,13660.00,IDLE(after reset),results/sitl_f1_f8_2rounds/results_remaining.json,N=1 round with full recovery to IDLE
+F5_R6_px4_restart,SITL,2rounds_R2_F5,true,547.80,11620.00,IDLE(after reset),results/sitl_f1_f8_2rounds/results_remaining.json,N=1 round with full recovery to IDLE
+T1_vision_follow,SITL,stage2_t1,true,2.03,,MISSION->HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,"cmd_pub=241, disp=0.448m, rejects=0"
+T2_vision_occlusion_R5,SITL,stage2_t2,true,1016.40,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,marker occluded -> perception silent -> R5
+T3_stream_loss_R5,SITL,stage2_t3,true,1001.20,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,"grab() fail logged, node alive"
+T4_delay_1000ms_R4,SITL,stage2_t4,true,1002.59,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,r4_reject_count=31 (value=injected age_ms)
+F3_R1_NaN,SIH,stage3_6c_agg_n10,true,0.47,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.47 p95=0.86 max=1.02 ms
+F3_R2_Fence,SIH,stage3_6c_agg_n10,true,0.43,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.43 p95=0.53 max=0.56 ms
+F3_R3_Jump,SIH,stage3_6c_agg_n10,true,0.42,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.29 p50=0.42 p95=0.47 max=0.5 ms
+F2_R4_stale_stamp,SIH,stage3_6c_agg_n10,true,0.40,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.37 p50=0.4 p95=0.58 max=0.68 ms
+F1_R5_cmd_timeout,SIH,stage3_6c_agg_n5,true,1003.66,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=5: min=1003.44 p50=1003.66 p95=1003.75 max=1003.75 ms
+T1_vision_follow,SIH,stage3_6c_t1,true,,,MISSION->HOLD,results/stage3_hil/stage3_6c_hil_summary.json,"cmd_pub=256, disp=0.449m, rejects=0"
+T2_vision_occlusion_R5,SIH,stage3_6c_t2,true,1014.50,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,real 6C-SIH occlusion -> R5 HOLD
+T4_delay_1000ms_R4,SIH,stage3_6c_t4,true,,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,r4_reject_count=31
+F9_R6_serial_link_loss,SIH,stage3_6c_f9_agent_kill,true,2698.50,8010.00,FAULT->DISARMED(MCU),results/stage3_hil/stage3_6c_hil_summary.json,feedback_timeout_ms=3000; 6C MCU independently landed to z=-0.049m & disarmed; reconnected in 8.01s
+F9_physical_tx_unplug,SIH,manual_f9_tx_wire,true,,2030.00,FAULT(R7)->IDLE,results/stage3_hil/manual_f9_f10_gateway.log,single-wire TX unplug triggered PX4 COM_OF_LOSS_T -> gateway R7 PX4_FAILSAFE (~0.5s); script missed timer (user pulled before Enter); 6C landed z=-0.043m disarmed; replug recover=2.03s
+F10_physical_power_cycle,SIH,manual_f10_usb_power,false,2405.00,,IDLE(R6)->RECOVERED,results/stage3_hil/manual_f9_f10_summary.txt,"detect_ms=2405 valid; ok=false marked because recovery timer (2.41s) hit tail -n 2 script bug matching pre-cut line (fixed afterward, not valid recovery metric)"

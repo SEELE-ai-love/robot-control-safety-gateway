@@ -1,0 +1,7 @@
+total_msgs=59
+visible_phase_msgs(0..2.3s)=56
+occluded_phase_msgs(3.0..4.9s)=0
+frame_id=camera_optical
+tvec_z_mean_m=0.4384
+capture_to_sub_age_ms: min=1.69, mean=1.93, max=2.48
+OCCLUSION_SILENCE_PASS

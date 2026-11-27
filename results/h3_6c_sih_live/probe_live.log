@@ -1,0 +1,10 @@
+[INFO] [1795535900.389684123] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":0,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 vehicle_status missing or stale","reason":"initialized"}
+[INFO] [1795535901.389922971] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 failsafe_flags missing or stale","reason":"initialized"}
+[INFO] [1795535902.440041646] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[INFO] [1795535903.490011201] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[INFO] [1795535904.539891879] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[INFO] [1795535905.589468332] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[INFO] [1795535906.639486956] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 vehicle_status missing or stale","reason":"initialized"}
+[INFO] [1795535907.639721916] [gateway]: {"event":"snapshot","mode":"live","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[INFO] [1795535907.968425760] [rclcpp]: signal_handler(signum=15)
+[INFO] [1795535907.968483897] [rclcpp]: signal_handler(signum=15)

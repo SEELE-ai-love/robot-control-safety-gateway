@@ -1,0 +1,91 @@
+{
+  "hardware": "Pixhawk 6C (PX4 v1.15.4 SIH) + CH340 /dev/ttyUSB0 @ 460800",
+  "T1_HIL_real_6c_vision_follow": {
+    "pass": true,
+    "cmd_pub_count": 256,
+    "reject_count": 0,
+    "start_ned": [
+      -0.02,
+      0.247,
+      -2.505
+    ],
+    "end_ned": [
+      0.387,
+      0.434,
+      -2.587
+    ],
+    "horizontal_displacement_m": 0.449
+  },
+  "T2_HIL_occlusion_r5": {
+    "pass": true,
+    "r5_detect_ms": 1014.5
+  },
+  "T4_HIL_delay_1000ms_r4": {
+    "pass": true,
+    "r4_reject_count": 31,
+    "state_stayed": "HOLD"
+  },
+  "HIL_F2_stale_stamp_R4": {
+    "pass": true,
+    "n": 10,
+    "min_ms": 0.37,
+    "p50_ms": 0.4,
+    "p95_ms": 0.58,
+    "max_ms": 0.68,
+    "mean_ms": 0.43
+  },
+  "HIL_F3_step_jump_R3": {
+    "pass": true,
+    "n": 10,
+    "min_ms": 0.29,
+    "p50_ms": 0.42,
+    "p95_ms": 0.47,
+    "max_ms": 0.5,
+    "mean_ms": 0.4
+  },
+  "HIL_F5_cmd_timeout_R5": {
+    "pass": true,
+    "n": 5,
+    "min_ms": 1003.44,
+    "p50_ms": 1003.66,
+    "p95_ms": 1003.75,
+    "max_ms": 1003.75,
+    "mean_ms": 1003.65
+  },
+  "HIL_F9_serial_link_severance": {
+    "pass": true,
+    "gateway_feedback_timeout_ms_param": 3000,
+    "layer1_gateway_detect_ms": 2698.5,
+    "layer1_transition_line": "[WARN] [1795678805.688952990] [gateway]: state MISSION -> FAULT: R6 failsafe_flags missing or stale",
+    "pre_cut_6c_status_nav_arm_fs": [
+      14,
+      2,
+      false
+    ],
+    "reconnected_without_reboot": true,
+    "reconnect_elapsed_s": 8.01,
+    "post_reconnect_6c_status_nav_arm_fs": [
+      14,
+      1,
+      false
+    ]
+  },
+  "HIL_F3_NaN_R1": {
+    "pass": true,
+    "n": 10,
+    "min_ms": 0.32,
+    "p50_ms": 0.47,
+    "p95_ms": 0.86,
+    "max_ms": 1.02,
+    "mean_ms": 0.53
+  },
+  "HIL_F3_Fence_R2": {
+    "pass": true,
+    "n": 10,
+    "min_ms": 0.32,
+    "p50_ms": 0.43,
+    "p95_ms": 0.53,
+    "max_ms": 0.56,
+    "mean_ms": 0.43
+  }
+}

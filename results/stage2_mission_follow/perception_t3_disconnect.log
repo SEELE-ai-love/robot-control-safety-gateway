@@ -1,0 +1,10 @@
+[342.646] [INFO] [1795677503.650307728] [perception_node]: Loaded camera intrinsics from /home/xy-shiqi/ws_offboard_control/src/perception/config/gf100_intrinsics.yaml
+[342.648] [INFO] [1795677503.652895351] [perception_node]: perception_node started | OpenCV=4.5.4 (new_aruco_api=0) | 640x480@30 (MJPG) | dict=DICT_4X4_50 size=0.154m | calibrated=true
+[342.649] [INFO] [1795677503.653916005] [perception_node]: Opened offline test video: /tmp/stage2_t3_live.avi
+[345.183] [ERROR] [1795677506.187448587] [perception_node]: Camera grab() failed (camera unplugged or stream lost); retrying reopen...
+[345.396] [ WARN:1] global ./modules/videoio/src/cap_gstreamer.cpp (873) open OpenCV | GStreamer warning: Error opening bin: no source element for URI "/tmp/stage2_t3_live.avi"
+[345.396] [ WARN:1] global ./modules/videoio/src/cap_gstreamer.cpp (616) isPipelinePlaying OpenCV | GStreamer warning: GStreamer: pipeline have not been created
+[345.538] [ERROR] [1795677506.542290721] [perception_node]: Failed to open test_video_path: /tmp/stage2_t3_live.avi
+[346.039] [ WARN:1] global ./modules/videoio/src/cap_gstreamer.cpp (873) open OpenCV | GStreamer warning: Error opening bin: no source element for URI "/tmp/stage2_t3_live.avi"
+[346.039] [ WARN:1] global ./modules/videoio/src/cap_gstreamer.cpp (616) isPipelinePlaying OpenCV | GStreamer warning: GStreamer: pipeline have not been created
+[346.102] [ERROR] [1795677507.106596954] [perception_node]: Failed to open test_video_path: /tmp/stage2_t3_live.avi

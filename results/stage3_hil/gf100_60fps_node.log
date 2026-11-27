@@ -1,0 +1,4 @@
+[INFO] [1795678014.458570134] [perception_node]: Loaded camera intrinsics from /home/xy-shiqi/ws_offboard_control/src/perception/config/gf100_intrinsics.yaml
+[INFO] [1795678014.461035491] [perception_node]: perception_node started | OpenCV=4.5.4 (new_aruco_api=0) | 640x480@60 (MJPG) | dict=DICT_4X4_50 size=0.154m | calibrated=true
+[INFO] [1795678014.604996166] [perception_node]: Camera opened (V4L2): negotiated 640x480 @ 60.0 fps (requested 640x480 @ 60 MJPG)
+[INFO] [1795678026.208262759] [rclcpp]: signal_handler(signum=15)

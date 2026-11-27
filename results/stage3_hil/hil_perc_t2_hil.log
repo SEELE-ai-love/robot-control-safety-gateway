@@ -1,0 +1,3 @@
+[1583.383] [INFO] [1795678744.387671025] [perception_node]: Loaded camera intrinsics from /home/xy-shiqi/ws_offboard_control/src/perception/config/gf100_intrinsics.yaml
+[1583.387] [INFO] [1795678744.390154403] [perception_node]: perception_node started | OpenCV=4.5.4 (new_aruco_api=0) | 640x480@30 (MJPG) | dict=DICT_4X4_50 size=0.154m | calibrated=true
+[1583.387] [INFO] [1795678744.391193109] [perception_node]: Opened offline test video: /tmp/stage2_occlude.avi

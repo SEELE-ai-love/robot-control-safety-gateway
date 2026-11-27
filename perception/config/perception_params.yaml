@@ -1,0 +1,17 @@
+perception_node:
+  ros__parameters:
+    device_index: 0
+    device_path: ""          # Set e.g. /dev/camera_gf100 after udev binding; overrides device_index
+    width: 640
+    height: 480
+    fps: 30                  # Use 60 for GF100 MJPG
+    fourcc: "MJPG"
+    marker_dict: "DICT_4X4_50"
+    marker_size_m: 0.1545    # Physical black-border side length (m)
+    target_marker_id: -1     # -1 = largest detected marker; >=0 = specific ArUco ID
+    calibration_file: "/home/xy-shiqi/ws_offboard_control/src/perception/config/gf100_intrinsics.yaml"
+    frame_id: "camera_optical"
+    artificial_delay_ms: 0.0 # T4 fault injection: subtract ms from header.stamp (0.0 = normal)
+    show_debug_view: false   # Set true on desktop Ubuntu to display live camera + ArUco overlay
+    test_video_path: ""      # Empty = real USB V4L2 camera; non-empty = offline MJPG test file
+    test_video_loop: true

@@ -1,0 +1,20 @@
+# Build & ROS 2 artifacts
+build/
+install/
+log/
+.colcon_test/
+*.egg-info/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# IDE & OS
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Large raw videos / temporary bags (keep videos/README.md)
+videos/*.mp4
+videos/*.mkv
+videos/*.avi
+*.ulg

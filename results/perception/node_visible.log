@@ -1,0 +1,4 @@
+[WARN] [1795518268.625103621] [perception_node]: Calibration file not provided/invalid (''); using approximate intrinsics (fx=fy=640.0). Run camera calibration before distance measurements!
+[INFO] [1795518268.627733508] [perception_node]: perception_node started | OpenCV=4.5.4 (new_aruco_api=0) | 640x480@30 (MJPG) | dict=DICT_4X4_50 size=0.150m | calibrated=false
+[INFO] [1795518268.638617989] [perception_node]: Opened offline test video: /tmp/marker_visible.avi
+[INFO] [1795519382.086911433] [rclcpp]: signal_handler(signum=15)
