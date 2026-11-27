@@ -10,13 +10,13 @@
 
 ```mermaid
 flowchart LR
-    CAM["GF100 相机 / 离线视频"] --> PERC["perception_node (C++17)<br/>grab() 立即打戳 + ArUco solvePnP"]
-    PERC -->|"/perception/marker"| MF["mission_follow_node (C++17)<br/>坐标变换 + 原样透传时间戳<br/>(0 个 /fmu/in/* 发布者)"]
-    OPS["上游业务服务<br/>takeoff / mission / land / reset"] --> GW
-    MF -->|"/gateway/cmd"| GW["gateway_cmd_whitelist (冻结 v1.0)<br/>preview/shadow/Live · 9态FSM · R1-R8 · 命令白名单"]
-    GW -->|"/fmu/in/offboard_control_mode (20Hz)<br/>/fmu/in/trajectory_setpoint<br/>/fmu/vehicle_command (仅176/400/21)"| AGENT["MicroXRCEAgent<br/>UDP:8888 (SITL) / UART 460800 (6C-SIH)"]
-    AGENT <-->|"uXRCE-DDS (HDLC+CRC16)"| PX4["PX4 v1.15.4<br/>SITL 或 真实 Pixhawk 6C (STM32H7 SIH)"]
-    PX4 -->|"/fmu/out/* (local_pos, status, failsafe, timesync)"| AGENT
+    CAM["GF100 相机 / 离线视频"] --> PERC["perception_node (C++17)"]
+    PERC -->|"/perception/marker"| MF["mission_follow_node (C++17)"]
+    OPS["上游业务服务 Trigger"] --> GW
+    MF -->|"/gateway/cmd"| GW["gateway_cmd_whitelist (冻结 v1.0)"]
+    GW -->|"20Hz 心跳 + 设定值 + 白名单指令(176/400/21)"| AGENT["MicroXRCEAgent (UDP / UART 460800)"]
+    AGENT <-->|"uXRCE-DDS (HDLC + CRC16)"| PX4["PX4 v1.15.4 (SITL / Pixhawk 6C-SIH)"]
+    PX4 -->|"local_pos / status / failsafe / timesync"| AGENT
     AGENT --> GW
     AGENT --> MF
     PX4 -.->|"USB-C MAVLink (仅观察)"| QGC["QGroundControl"]
