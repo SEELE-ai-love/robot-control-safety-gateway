@@ -1,0 +1,10 @@
+{"fps":29.22,"dt_mean_ms":34.22,"dt_std_ms":3.82,"dt_max_ms":48.03,"proc_ms":23.60,"proc_max_ms":44.69,"frames_captured":19,"frames_processed":18,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.08,"dt_mean_ms":33.25,"dt_std_ms":1.83,"dt_max_ms":35.99,"proc_ms":21.83,"proc_max_ms":25.88,"frames_captured":29,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.00,"dt_mean_ms":33.34,"dt_std_ms":1.88,"dt_max_ms":36.02,"proc_ms":21.18,"proc_max_ms":26.58,"frames_captured":30,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.00,"dt_mean_ms":33.34,"dt_std_ms":1.86,"dt_max_ms":35.99,"proc_ms":21.52,"proc_max_ms":25.62,"frames_captured":30,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.00,"dt_mean_ms":33.34,"dt_std_ms":1.87,"dt_max_ms":36.02,"proc_ms":21.49,"proc_max_ms":27.34,"frames_captured":30,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":29.92,"dt_mean_ms":33.42,"dt_std_ms":1.90,"dt_max_ms":36.02,"proc_ms":22.08,"proc_max_ms":27.80,"frames_captured":31,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.08,"dt_mean_ms":33.25,"dt_std_ms":1.85,"dt_max_ms":36.03,"proc_ms":21.96,"proc_max_ms":31.99,"frames_captured":29,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":29.92,"dt_mean_ms":33.42,"dt_std_ms":1.91,"dt_max_ms":36.04,"proc_ms":21.37,"proc_max_ms":29.71,"frames_captured":31,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.08,"dt_mean_ms":33.25,"dt_std_ms":1.82,"dt_max_ms":35.98,"proc_ms":21.33,"proc_max_ms":33.94,"frames_captured":29,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}
+{"fps":30.00,"dt_mean_ms":33.34,"dt_std_ms":1.89,"dt_max_ms":36.09,"proc_ms":22.17,"proc_max_ms":32.79,"frames_captured":30,"frames_processed":30,"dropped_frames":0,"detections":0,"calibrated":true,"opencv":"4.5.4"}

@@ -1,0 +1,162 @@
+{
+  "platform": "Raspberry Pi 4B ARM64 + Pixhawk 6C (PL011 @ 921600)",
+  "flight": {
+    "takeoff_ok": true,
+    "land_ok": false,
+    "final_z_m": -2.531,
+    "final_arming_state": 2
+  },
+  "bag_counts": {
+    "/fmu/out/vehicle_status": 81,
+    "/fmu/out/vehicle_local_position": 3919,
+    "/fmu/in/offboard_control_mode": 765,
+    "/fmu/in/trajectory_setpoint": 765,
+    "/gateway/cmd": 195
+  },
+  "f6_offboard_heartbeat_dt_ms": {
+    "n": 764,
+    "min_ms": 48.596,
+    "p50_ms": 50.008,
+    "p95_ms": 50.44,
+    "p99_ms": 50.694,
+    "max_ms": 51.549,
+    "mean_ms": 49.999
+  },
+  "f6_heartbeat_hz": 20.0,
+  "f6_heartbeat_gt_100ms": 0,
+  "f6_heartbeat_gt_200ms": 0,
+  "active_921600_lpos_dt_ms": {
+    "n": 3918,
+    "min_ms": 5.445,
+    "p50_ms": 10.009,
+    "p95_ms": 10.771,
+    "p99_ms": 12.871,
+    "max_ms": 37.224,
+    "mean_ms": 10.006
+  },
+  "active_921600_lpos_gaps_gt_200ms": 0,
+  "faults": {
+    "PI4B_F3_NaN_R1": {
+      "n": 10,
+      "min_ms": 0.755,
+      "p50_ms": 0.812,
+      "p95_ms": 0.968,
+      "p99_ms": 1.048,
+      "max_ms": 1.068,
+      "mean_ms": 0.829,
+      "raw_ms": [
+        1.068,
+        0.831,
+        0.755,
+        0.808,
+        0.779,
+        0.824,
+        0.816,
+        0.796,
+        0.846,
+        0.77
+      ],
+      "pass": true
+    },
+    "PI4B_F3_Fence_R2": {
+      "n": 10,
+      "min_ms": 0.72,
+      "p50_ms": 0.837,
+      "p95_ms": 1.05,
+      "p99_ms": 1.168,
+      "max_ms": 1.197,
+      "mean_ms": 0.858,
+      "raw_ms": [
+        1.197,
+        0.823,
+        0.854,
+        0.72,
+        0.825,
+        0.805,
+        0.854,
+        0.848,
+        0.783,
+        0.87
+      ],
+      "pass": true
+    },
+    "PI4B_F3_Jump_R3": {
+      "n": 10,
+      "min_ms": 0.774,
+      "p50_ms": 0.84,
+      "p95_ms": 1.095,
+      "p99_ms": 1.226,
+      "max_ms": 1.259,
+      "mean_ms": 0.878,
+      "raw_ms": [
+        1.259,
+        0.809,
+        0.845,
+        0.835,
+        0.862,
+        0.854,
+        0.894,
+        0.829,
+        0.774,
+        0.819
+      ],
+      "pass": true
+    },
+    "PI4B_F2_Stale_R4": {
+      "n": 10,
+      "min_ms": 0.757,
+      "p50_ms": 0.839,
+      "p95_ms": 1.079,
+      "p99_ms": 1.185,
+      "max_ms": 1.212,
+      "mean_ms": 0.874,
+      "raw_ms": [
+        1.212,
+        0.856,
+        0.825,
+        0.89,
+        0.757,
+        0.812,
+        0.852,
+        0.81,
+        0.806,
+        0.916
+      ],
+      "pass": true
+    },
+    "PI4B_F1_CmdTimeout_R5": {
+      "n": 10,
+      "min_ms": 1025.97,
+      "p50_ms": 1035.755,
+      "p95_ms": 1045.242,
+      "p99_ms": 1045.256,
+      "max_ms": 1045.26,
+      "mean_ms": 1037.505,
+      "raw_ros_ms": [
+        1025.97,
+        1035.5,
+        1035.77,
+        1035.74,
+        1035.89,
+        1045.22,
+        1035.32,
+        1045.1,
+        1045.26,
+        1035.28
+      ],
+      "raw_wall_ms": [
+        1026.81,
+        1036.36,
+        1036.62,
+        1036.57,
+        1036.64,
+        1046.09,
+        1036.12,
+        1045.94,
+        1046.13,
+        1036.05
+      ],
+      "pass": true
+    }
+  }
+}

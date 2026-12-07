@@ -1,0 +1,12 @@
+
+Files:             bag_shadow_isolation_0.db3
+Bag size:          34.0 KiB
+Storage id:        sqlite3
+Duration:          5.785881454s
+Start:             Dec  7 2026 22:58:21.416949377 (1796655501.416949377)
+End:               Dec  7 2026 22:58:27.202830831 (1796655507.202830831)
+Messages:          53
+Topic information: Topic: /fmu/in/offboard_control_mode | Type: px4_msgs/msg/OffboardControlMode | Count: 0 | Serialization Format: cdr
+                   Topic: /fmu/in/trajectory_setpoint | Type: px4_msgs/msg/TrajectorySetpoint | Count: 0 | Serialization Format: cdr
+                   Topic: /gateway/cmd | Type: geometry_msgs/msg/PoseStamped | Count: 53 | Serialization Format: cdr
+

@@ -24,14 +24,30 @@ T1_vision_follow,SITL,stage2_t1,true,2.03,,MISSION->HOLD,results/stage2_mission_
 T2_vision_occlusion_R5,SITL,stage2_t2,true,1016.40,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,marker occluded -> perception silent -> R5
 T3_stream_loss_R5,SITL,stage2_t3,true,1001.20,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,"grab() fail logged, node alive"
 T4_delay_1000ms_R4,SITL,stage2_t4,true,1002.59,,HOLD,results/stage2_mission_follow/stage2_t1_t4_summary.json,r4_reject_count=31 (value=injected age_ms)
-F3_R1_NaN,SIH,stage3_6c_agg_n10,true,0.47,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.47 p95=0.86 max=1.02 ms
-F3_R2_Fence,SIH,stage3_6c_agg_n10,true,0.43,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.43 p95=0.53 max=0.56 ms
-F3_R3_Jump,SIH,stage3_6c_agg_n10,true,0.42,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.29 p50=0.42 p95=0.47 max=0.5 ms
-F2_R4_stale_stamp,SIH,stage3_6c_agg_n10,true,0.40,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.37 p50=0.4 p95=0.58 max=0.68 ms
-F1_R5_cmd_timeout,SIH,stage3_6c_agg_n5,true,1003.66,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=5: min=1003.44 p50=1003.66 p95=1003.75 max=1003.75 ms
-T1_vision_follow,SIH,stage3_6c_t1,true,,,MISSION->HOLD,results/stage3_hil/stage3_6c_hil_summary.json,"cmd_pub=256, disp=0.449m, rejects=0"
-T2_vision_occlusion_R5,SIH,stage3_6c_t2,true,1014.50,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,real 6C-SIH occlusion -> R5 HOLD
-T4_delay_1000ms_R4,SIH,stage3_6c_t4,true,,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,r4_reject_count=31
-F9_R6_serial_link_loss,SIH,stage3_6c_f9_agent_kill,true,2698.50,8010.00,FAULT->DISARMED(MCU),results/stage3_hil/stage3_6c_hil_summary.json,feedback_timeout_ms=3000; 6C MCU independently landed to z=-0.049m & disarmed; reconnected in 8.01s
-F9_physical_tx_unplug,SIH,manual_f9_tx_wire,true,,2030.00,FAULT(R7)->IDLE,results/stage3_hil/manual_f9_f10_gateway.log,single-wire TX unplug triggered PX4 COM_OF_LOSS_T -> gateway R7 PX4_FAILSAFE (~0.5s); script missed timer (user pulled before Enter); 6C landed z=-0.043m disarmed; replug recover=2.03s
-F10_physical_power_cycle,SIH,manual_f10_usb_power,false,2405.00,,IDLE(R6)->RECOVERED,results/stage3_hil/manual_f9_f10_summary.txt,"detect_ms=2405 valid; ok=false marked because recovery timer (2.41s) hit tail -n 2 script bug matching pre-cut line (fixed afterward, not valid recovery metric)"
+F3_R1_NaN,SIH-CH340,stage3_6c_agg_n10,true,0.47,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.47 p95=0.86 max=1.02 ms
+F3_R2_Fence,SIH-CH340,stage3_6c_agg_n10,true,0.43,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.32 p50=0.43 p95=0.53 max=0.56 ms
+F3_R3_Jump,SIH-CH340,stage3_6c_agg_n10,true,0.42,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.29 p50=0.42 p95=0.47 max=0.5 ms
+F2_R4_stale_stamp,SIH-CH340,stage3_6c_agg_n10,true,0.40,,MISSION(reject),results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=10: min=0.37 p50=0.4 p95=0.58 max=0.68 ms
+F1_R5_cmd_timeout,SIH-CH340,stage3_6c_agg_n5,true,1003.66,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,aggregated N=5: min=1003.44 p50=1003.66 p95=1003.75 max=1003.75 ms
+T1_vision_follow,SIH-CH340,stage3_6c_t1,true,,,MISSION->HOLD,results/stage3_hil/stage3_6c_hil_summary.json,"cmd_pub=256, disp=0.449m, rejects=0"
+T2_vision_occlusion_R5,SIH-CH340,stage3_6c_t2,true,1014.50,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,real 6C-SIH occlusion -> R5 HOLD
+T4_delay_1000ms_R4,SIH-CH340,stage3_6c_t4,true,,,HOLD,results/stage3_hil/stage3_6c_hil_summary.json,r4_reject_count=31
+F9_R6_serial_link_loss,SIH-CH340,stage3_6c_f9_agent_kill,true,2698.50,8010.00,FAULT->DISARMED(MCU),results/stage3_hil/stage3_6c_hil_summary.json,feedback_timeout_ms=3000; 6C MCU independently landed to z=-0.049m & disarmed; reconnected in 8.01s
+F9_physical_tx_unplug,SIH-CH340,manual_f9_tx_wire,true,,2030.00,FAULT(R7)->IDLE,results/stage3_hil/manual_f9_f10_gateway.log,single-wire TX unplug triggered PX4 COM_OF_LOSS_T -> gateway R7 PX4_FAILSAFE (~0.5s); script missed timer (user pulled before Enter); 6C landed z=-0.043m disarmed; replug recover=2.03s
+F10_physical_power_cycle,SIH-CH340,manual_f10_usb_power,false,2405.00,,IDLE(R6)->RECOVERED,results/stage3_hil/manual_f9_f10_summary.txt,"detect_ms=2405 valid; ok=false marked because recovery timer (2.41s) hit tail -n 2 script bug matching pre-cut line (fixed afterward, not valid recovery metric)"
+F3_R1_NaN,SIH-Pi4B,stage4_pi4b_agg_n10,true,0.81,,MISSION(reject),results/stage4_pi4b/stage4_pi4b_6c_summary.json,ARM64 Pi 4B PL011@921600 N=10: min=0.755 p50=0.812 p95=0.968 max=1.068 ms
+F3_R2_Fence,SIH-Pi4B,stage4_pi4b_agg_n10,true,0.84,,MISSION(reject),results/stage4_pi4b/stage4_pi4b_6c_summary.json,ARM64 Pi 4B PL011@921600 N=10: min=0.72 p50=0.837 p95=1.05 max=1.197 ms
+F3_R3_Jump,SIH-Pi4B,stage4_pi4b_agg_n10,true,0.84,,MISSION(reject),results/stage4_pi4b/stage4_pi4b_6c_summary.json,ARM64 Pi 4B PL011@921600 N=10: min=0.774 p50=0.84 p95=1.095 max=1.259 ms
+F2_R4_stale_stamp,SIH-Pi4B,stage4_pi4b_agg_n10,true,0.84,,MISSION(reject),results/stage4_pi4b/stage4_pi4b_6c_summary.json,ARM64 Pi 4B PL011@921600 N=10: min=0.757 p50=0.839 p95=1.079 max=1.212 ms
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r01,true,1025.97,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r02,true,1035.50,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r03,true,1035.77,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r04,true,1035.74,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r05,true,1035.89,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r06,true,1045.22,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r07,true,1035.32,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r08,true,1045.10,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r09,true,1045.26,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F1_R5_cmd_timeout,SIH-Pi4B,stage4_pi4b_r10,true,1035.28,,HOLD,results/stage4_pi4b/pi4b_live_gateway.log,ARM64 Pi 4B PL011@921600 per-run: t(MISSION->HOLD R5) - t(last accept)
+F6_offboard_heartbeat_rosbag2,SIH-Pi4B,bag_live_6c_f6_n764,true,50.01,,LANDING->IDLE,results/stage4_pi4b/f6_offboard_heartbeat_dt.csv,"rosbag2 N=764 intervals: hz=20.0, min=48.596, p50=50.008, p99=50.694, max=51.549ms, gt100ms=0"
+Shadow_output_isolation_rosbag2,SIH-Pi4B,bag_shadow_isolation,true,,,SHADOW(0 /fmu/in/*),results/stage4_pi4b/shadow_isolation_summary.json,"rosbag2 /gateway/cmd=53 (shadow=50, rejects={'R1': 1, 'R2': 1, 'R4': 1}), /fmu/in/*=0/0/0"

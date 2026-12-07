@@ -1,0 +1,25 @@
+{
+  "mode": "shadow",
+  "platform": "Raspberry Pi 4B ARM64 + Pixhawk 6C (PL011 @ 921600)",
+  "valid_cmds_sent": 50,
+  "invalid_cmds_sent": 3,
+  "takeoff_service_in_shadow": {
+    "success": false,
+    "message": "REQ_TAKEOFF: gateway mode must be Live"
+  },
+  "rosbag2_topic_counts": {
+    "/gateway/cmd": 53,
+    "/fmu/in/trajectory_setpoint": 0,
+    "/fmu/in/offboard_control_mode": 0,
+    "/fmu/in/vehicle_command": 0
+  },
+  "gateway_log_counts": {
+    "shadow_would_send": 50,
+    "reject_by_rule": {
+      "R1": 1,
+      "R2": 1,
+      "R4": 1
+    }
+  },
+  "pass": true
+}

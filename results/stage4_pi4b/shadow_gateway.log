@@ -1,0 +1,78 @@
+[5566.379384] [INFO] [1796655484.642003782] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":0,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 vehicle_status missing or stale","reason":"initialized"}
+[5567.429266] [INFO] [1796655485.691988031] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5568.479227] [INFO] [1796655486.741970297] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5569.529250] [INFO] [1796655487.791928671] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5570.579155] [INFO] [1796655488.841908690] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5571.629156] [INFO] [1796655489.891908892] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5572.629194] [INFO] [1796655490.891923347] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5573.679193] [INFO] [1796655491.941897100] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5574.729140] [INFO] [1796655492.991866535] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5575.729142] [INFO] [1796655493.991872909] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5576.779117] [INFO] [1796655495.041841265] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5577.829136] [INFO] [1796655496.091827359] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5578.829293] [INFO] [1796655497.091839856] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5579.830743] [INFO] [1796655498.092012255] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5580.879263] [INFO] [1796655499.141835696] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5581.879157] [INFO] [1796655500.141898629] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5582.930687] [INFO] [1796655501.191850026] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5583.155222] [INFO] [1796655501.417012339] [gateway]: {"t":1796655501.417,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.50,"y":0.20,"z":-2.50}
+[5583.261716] [INFO] [1796655501.523702878] [gateway]: {"t":1796655501.524,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.52,"y":0.20,"z":-2.50}
+[5583.371197] [INFO] [1796655501.632711964] [gateway]: {"t":1796655501.633,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.54,"y":0.20,"z":-2.50}
+[5583.481873] [INFO] [1796655501.742870203] [gateway]: {"t":1796655501.743,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.56,"y":0.20,"z":-2.50}
+[5583.590873] [INFO] [1796655501.852779631] [gateway]: {"t":1796655501.853,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.58,"y":0.20,"z":-2.50}
+[5583.701282] [INFO] [1796655501.962748503] [gateway]: {"t":1796655501.963,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.60,"y":0.20,"z":-2.50}
+[5583.801741] [INFO] [1796655502.064075751] [gateway]: {"t":1796655502.064,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.62,"y":0.20,"z":-2.50}
+[5583.914857] [INFO] [1796655502.176378262] [gateway]: {"t":1796655502.176,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.64,"y":0.20,"z":-2.50}
+[5583.979713] [INFO] [1796655502.241800125] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5584.021254] [INFO] [1796655502.282567288] [gateway]: {"t":1796655502.283,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.66,"y":0.20,"z":-2.50}
+[5584.121466] [INFO] [1796655502.383529799] [gateway]: {"t":1796655502.383,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.68,"y":0.20,"z":-2.50}
+[5584.231389] [INFO] [1796655502.492838548] [gateway]: {"t":1796655502.493,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.70,"y":0.20,"z":-2.50}
+[5584.341291] [INFO] [1796655502.603299673] [gateway]: {"t":1796655502.603,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.72,"y":0.20,"z":-2.50}
+[5584.451073] [INFO] [1796655502.713070510] [gateway]: {"t":1796655502.713,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.74,"y":0.20,"z":-2.50}
+[5584.561262] [INFO] [1796655502.823389395] [gateway]: {"t":1796655502.823,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.76,"y":0.20,"z":-2.50}
+[5584.675045] [INFO] [1796655502.936238085] [gateway]: {"t":1796655502.936,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.78,"y":0.20,"z":-2.50}
+[5584.780863] [INFO] [1796655503.042846514] [gateway]: {"t":1796655503.043,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.80,"y":0.20,"z":-2.50}
+[5584.891048] [INFO] [1796655503.152987197] [gateway]: {"t":1796655503.153,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.82,"y":0.20,"z":-2.50}
+[5584.980250] [INFO] [1796655503.241833032] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5585.001631] [INFO] [1796655503.263363305] [gateway]: {"t":1796655503.263,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.84,"y":0.20,"z":-2.50}
+[5585.111365] [INFO] [1796655503.373014864] [gateway]: {"t":1796655503.373,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.86,"y":0.20,"z":-2.50}
+[5585.221214] [INFO] [1796655503.482994365] [gateway]: {"t":1796655503.483,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.88,"y":0.20,"z":-2.50}
+[5585.334383] [INFO] [1796655503.596636638] [gateway]: {"t":1796655503.597,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.90,"y":0.20,"z":-2.50}
+[5585.441153] [INFO] [1796655503.703028013] [gateway]: {"t":1796655503.703,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.92,"y":0.20,"z":-2.50}
+[5585.550187] [INFO] [1796655503.812611055] [gateway]: {"t":1796655503.813,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.94,"y":0.20,"z":-2.50}
+[5585.661444] [INFO] [1796655503.923265511] [gateway]: {"t":1796655503.923,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.96,"y":0.20,"z":-2.50}
+[5585.770828] [INFO] [1796655504.033251382] [gateway]: {"t":1796655504.033,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":0.98,"y":0.20,"z":-2.50}
+[5585.885210] [INFO] [1796655504.146917118] [gateway]: {"t":1796655504.147,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.00,"y":0.20,"z":-2.50}
+[5585.992790] [INFO] [1796655504.254568848] [gateway]: {"t":1796655504.255,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.02,"y":0.20,"z":-2.50}
+[5586.029036] [INFO] [1796655504.291783182] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5586.094740] [INFO] [1796655504.356575310] [gateway]: {"t":1796655504.357,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.04,"y":0.20,"z":-2.50}
+[5586.201015] [INFO] [1796655504.463059684] [gateway]: {"t":1796655504.463,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.06,"y":0.20,"z":-2.50}
+[5586.312535] [INFO] [1796655504.574161097] [gateway]: {"t":1796655504.574,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.08,"y":0.20,"z":-2.50}
+[5586.420975] [INFO] [1796655504.683212775] [gateway]: {"t":1796655504.683,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.10,"y":0.20,"z":-2.50}
+[5586.531397] [INFO] [1796655504.793279237] [gateway]: {"t":1796655504.793,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.12,"y":0.20,"z":-2.50}
+[5586.644245] [INFO] [1796655504.906581755] [gateway]: {"t":1796655504.907,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.14,"y":0.20,"z":-2.50}
+[5586.750904] [INFO] [1796655505.013044147] [gateway]: {"t":1796655505.013,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.16,"y":0.20,"z":-2.50}
+[5586.861186] [INFO] [1796655505.123423420] [gateway]: {"t":1796655505.123,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.18,"y":0.20,"z":-2.50}
+[5586.971145] [INFO] [1796655505.233133220] [gateway]: {"t":1796655505.233,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.20,"y":0.20,"z":-2.50}
+[5587.030045] [INFO] [1796655505.291819011] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5587.083174] [INFO] [1796655505.343964284] [gateway]: {"t":1796655505.344,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.22,"y":0.20,"z":-2.50}
+[5587.191045] [INFO] [1796655505.453223496] [gateway]: {"t":1796655505.453,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.24,"y":0.20,"z":-2.50}
+[5587.304767] [INFO] [1796655505.566417848] [gateway]: {"t":1796655505.566,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.26,"y":0.20,"z":-2.50}
+[5587.411016] [INFO] [1796655505.673014479] [gateway]: {"t":1796655505.673,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.28,"y":0.20,"z":-2.50}
+[5587.521569] [INFO] [1796655505.783325346] [gateway]: {"t":1796655505.783,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.30,"y":0.20,"z":-2.50}
+[5587.631388] [INFO] [1796655505.893505455] [gateway]: {"t":1796655505.893,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.32,"y":0.20,"z":-2.50}
+[5587.741504] [INFO] [1796655506.003514529] [gateway]: {"t":1796655506.003,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.34,"y":0.20,"z":-2.50}
+[5587.851317] [INFO] [1796655506.113192606] [gateway]: {"t":1796655506.113,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.36,"y":0.20,"z":-2.50}
+[5587.964458] [INFO] [1796655506.226569585] [gateway]: {"t":1796655506.227,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.38,"y":0.20,"z":-2.50}
+[5588.070628] [INFO] [1796655506.332680444] [gateway]: {"t":1796655506.333,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.40,"y":0.20,"z":-2.50}
+[5588.079821] [INFO] [1796655506.341724359] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5588.181031] [INFO] [1796655506.443033347] [gateway]: {"t":1796655506.443,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.42,"y":0.20,"z":-2.50}
+[5588.291101] [INFO] [1796655506.553152012] [gateway]: {"t":1796655506.553,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.44,"y":0.20,"z":-2.50}
+[5588.401305] [INFO] [1796655506.663690616] [gateway]: {"t":1796655506.664,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.46,"y":0.20,"z":-2.50}
+[5588.514324] [INFO] [1796655506.776206958] [gateway]: {"t":1796655506.776,"event":"shadow","mode":"shadow","rule":"","reason":"would send","x":1.48,"y":0.20,"z":-2.50}
+[5588.624213] [WARN] [1796655506.886108532] [gateway]: {"t":1796655506.886,"event":"reject","mode":"shadow","rule":"R1","reason":"NaN or Inf","x":nan,"y":0.00,"z":-2.50}
+[5588.781049] [WARN] [1796655507.043246659] [gateway]: {"t":1796655507.043,"event":"reject","mode":"shadow","rule":"R2","reason":"outside horizontal fence","x":25.00,"y":0.00,"z":-2.50}
+[5588.940969] [WARN] [1796655507.203241141] [gateway]: {"t":1796655507.203,"event":"reject","mode":"shadow","rule":"R4","reason":"stale stamp","x":1.00,"y":0.00,"z":-2.50}
+[5589.130559] [INFO] [1796655507.391720186] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5590.130681] [INFO] [1796655508.391743934] [gateway]: {"event":"snapshot","mode":"shadow","state":"IDLE","nav":4,"armed":false,"mission":false,"cmd_op":"NONE","fault":"NONE","action":"NONE","health":"R6 battery_status missing or stale","reason":"initialized"}
+[5590.975206] [INFO] [1796655509.237960016] [rclcpp]: signal_handler(SIGINT/SIGTERM)

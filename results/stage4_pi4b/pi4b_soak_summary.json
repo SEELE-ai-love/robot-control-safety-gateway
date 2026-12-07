@@ -1,0 +1,51 @@
+{
+  "duration_s": 300.0,
+  "samples": 150,
+  "all_processes_alive": true,
+  "processes_alive": {
+    "gateway": true,
+    "perception": true,
+    "mission_follow": true
+  },
+  "temp_c": {
+    "min": 56.4,
+    "mean": 58.07,
+    "max": 59.9
+  },
+  "throttled_flags_seen": [
+    "0x0"
+  ],
+  "zero_throttling": true,
+  "cpu_pct": {
+    "min": 37.4,
+    "mean": 42.2,
+    "max": 47.9
+  },
+  "mem_used_mb": {
+    "start": 483.4,
+    "end": 487.5,
+    "delta": 4.1,
+    "max": 487.6
+  },
+  "lpos_hz": {
+    "min": 97.97,
+    "mean": 99.28,
+    "max": 99.93
+  },
+  "timesync_rtt_ms": {
+    "min": 2.27,
+    "mean": 7.16,
+    "max": 10.525
+  },
+  "cam_fps": {
+    "min": 29.95,
+    "mean": 30.0,
+    "max": 30.08
+  },
+  "cam_proc_ms": {
+    "min": 6.72,
+    "mean": 7.26,
+    "max": 7.74
+  },
+  "total_cam_dropped_frames": 0
+}

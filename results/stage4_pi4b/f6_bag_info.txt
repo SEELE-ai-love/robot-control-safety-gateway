@@ -1,0 +1,14 @@
+
+Files:             bag_live_6c_f6_0.db3
+Bag size:          1.1 MiB
+Storage id:        sqlite3
+Duration:          39.204848449s
+Start:             Dec  7 2026 23:00:06.215832964 (1796655606.215832964)
+End:               Dec  7 2026 23:00:45.420681413 (1796655645.420681413)
+Messages:          5725
+Topic information: Topic: /gateway/cmd | Type: geometry_msgs/msg/PoseStamped | Count: 195 | Serialization Format: cdr
+                   Topic: /fmu/in/trajectory_setpoint | Type: px4_msgs/msg/TrajectorySetpoint | Count: 765 | Serialization Format: cdr
+                   Topic: /fmu/in/offboard_control_mode | Type: px4_msgs/msg/OffboardControlMode | Count: 765 | Serialization Format: cdr
+                   Topic: /fmu/out/vehicle_local_position | Type: px4_msgs/msg/VehicleLocalPosition | Count: 3919 | Serialization Format: cdr
+                   Topic: /fmu/out/vehicle_status | Type: px4_msgs/msg/VehicleStatus | Count: 81 | Serialization Format: cdr
+

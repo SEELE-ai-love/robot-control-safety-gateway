@@ -1,0 +1,54 @@
+{
+  "platform": "Raspberry Pi 4B ARM64 (ROS 2 Humble Fast-DDS)",
+  "q1_px4_topic_compatibility": {
+    "reliable_mismatch": {
+      "reliability": "RELIABLE",
+      "duration_s": 5.016,
+      "received_msgs": 0,
+      "hz": 0.0
+    },
+    "best_effort_match": {
+      "reliability": "BEST_EFFORT",
+      "duration_s": 5.008,
+      "received_msgs": 501,
+      "hz": 100.04
+    }
+  },
+  "q2_slow_consumer_backlog": {
+    "pub_hz": 50.0,
+    "consumer_work_ms": 35.0,
+    "duration_s": 8.0,
+    "reliable_k50": {
+      "n": 229,
+      "min_ms": 2.228,
+      "p50_ms": 988.159,
+      "p95_ms": 1021.426,
+      "p99_ms": 1181.654,
+      "max_ms": 1220.684,
+      "mean_ms": 872.295,
+      "reliability": "RELIABLE",
+      "depth": 50,
+      "sent_msgs": 400,
+      "received_msgs": 229,
+      "dropped_or_skipped": 171,
+      "exceed_ttl_500ms_count": 200,
+      "csv": "qos_reliable_k50.csv"
+    },
+    "besteffort_k1": {
+      "n": 216,
+      "min_ms": 1.313,
+      "p50_ms": 10.779,
+      "p95_ms": 19.634,
+      "p99_ms": 20.41,
+      "max_ms": 20.82,
+      "mean_ms": 10.917,
+      "reliability": "BEST_EFFORT",
+      "depth": 1,
+      "sent_msgs": 400,
+      "received_msgs": 216,
+      "dropped_or_skipped": 184,
+      "exceed_ttl_500ms_count": 0,
+      "csv": "qos_besteffort_k1.csv"
+    }
+  }
+}
