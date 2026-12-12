@@ -137,19 +137,6 @@ make test
 
 ---
 
-## 限制与未做
-
-- **硬件归属说明**：本实验所用 Pixhawk 6C 飞控与配套板卡为借用实验设备，未做永久性固件改动。
-- **SITL 与 6C-SIH 差异**：SITL 运行在本机 UDP 回环；6C-SIH 运行在真实 STM32H7 硬件与真实 PL011/UART 物理链路上，但动力学与传感器来自 PX4 内部 SIH 模型且电池报文通过非侵入式 `sih_battery_shim.py` 模拟。
-- **没有带桨飞行**：全部测试均在桌面无桨仿真或硬件在环条件下完成，不涉及带桨升空与户外抗风验证。
-- **MAVLink 仅用于观察**：USB-C MAVLink 接口仅用于 QGroundControl 地面站遥测观察，控制闭环完全通过独立 TELEM2 串口的 uXRCE-DDS 完成。
-- **当前仍未做项清单**：
-  1. **待做**：补齐 `F4 / F6 / F7 / F8 / F9 / F10` 恢复样本至 `N ≥ 10`，生成 `F4_recover.png`；
-  2. **待做**：将树莓派 4B 全栈烤机时长由当前 5 分钟（`300 s`）扩展至 30 分钟长时烤机（`scripts/run_pi4b_soak.py --duration-s 1800`）；
-  3. **待做**：录制 60~90 秒桌面一镜到底演示视频。
-
----
-
 ## 参考与致谢
 
 - **状态机思路参考**：借鉴了 [ZJU-FAST-Lab/Fast-Drone-250](https://github.com/ZJU-FAST-Lab/Fast-Drone-250) 中 `px4ctrl` 的外部控制分段状态机与人工接管思想，**未复制其任何源代码**。
